@@ -2423,3 +2423,6 @@ date_execution;date_cloture;ticker;regle;valide;signal;cloture;stop
 2026-12-02;2026-12-01;V;Tendance (moyennes 50/200);0;EN COURS ACHAT;424.97;326.676
 2026-12-02;2026-12-01;V;Cassure 20 jours;0;RIEN;424.97;
 2026-12-02;2026-12-01;V;Retour à la moyenne (RSI 2);1;RIEN;424.97;
+2026-12-02;2026-12-01;^FCHI;Tendance (moyennes 50/200);0;SORTIR VENTE;8217.69;
+2026-12-02;2026-12-01;^FCHI;Cassure 20 jours;0;RIEN;8217.69;
+2026-12-02;2026-12-01;^FCHI;Retour à la moyenne (RSI 2);0;RIEN;8217.69;
