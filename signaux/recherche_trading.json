@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "selection": {
     "debut": "2021-01-01",
     "fin": "2022-12-31"
@@ -72553,10 +72553,10 @@
   "sources": [
     {
       "ticker": "BTC-USD",
-      "debut": "2014-12-14",
+      "debut": "2014-12-15",
       "fin": "2026-12-13",
-      "lignes": 4383,
-      "sha256": "1a0c1c663e191fba35903bcaef4ae629ec8c8134d8eecf3296d7e88dd9da3030"
+      "lignes": 4382,
+      "sha256": "3dc28eb56551c80f95e45dc8c28bb2ec43d8795f7e5246bc85dbbeff0b3bf59f"
     },
     {
       "ticker": "ETH-USD",
