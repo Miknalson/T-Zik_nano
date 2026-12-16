@@ -2942,3 +2942,9 @@ date_execution;date_cloture;ticker;regle;valide;signal;cloture;stop
 2026-12-16;2026-12-15;EURGBP=X;Tendance (moyennes 50/200);0;EN COURS VENTE;0.83609;0.873036
 2026-12-16;2026-12-15;EURGBP=X;Cassure 20 jours;0;RIEN;0.83609;
 2026-12-16;2026-12-15;EURGBP=X;Retour à la moyenne (RSI 2);0;RIEN;0.83609;
+2026-12-16;2026-12-15;^FCHI;Tendance (moyennes 50/200);0;ENTRER VENTE;8124.02;8312.86
+2026-12-16;2026-12-15;^FCHI;Cassure 20 jours;0;RIEN;8124.02;
+2026-12-16;2026-12-15;^FCHI;Retour à la moyenne (RSI 2);0;RIEN;8124.02;
+2026-12-16;2026-12-15;V;Tendance (moyennes 50/200);0;EN COURS ACHAT;417.06;326.676
+2026-12-16;2026-12-15;V;Cassure 20 jours;0;STOP TOUCHÉ;417.06;
+2026-12-16;2026-12-15;V;Retour à la moyenne (RSI 2);1;ENTRER ACHAT;417.06;400.974
