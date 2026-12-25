@@ -1,0 +1,47 @@
+name: "🇬🇧 Notifications d'anglais"
+run-name: "🇬🇧 ${{ inputs.creneau && format('Test {0}', inputs.creneau) || github.event.schedule }}"
+
+on:
+  schedule:
+    # 6 h, 12 h et 18 h à Paris. GitHub ne connaît que l'UTC : chaque créneau a un horaire
+    # d'hiver (UTC+1) et un d'été (UTC+2) ; le script garde le bon et ignore l'autre.
+    # Programmé 5 minutes avant l'heure pile, car GitHub démarre souvent en retard.
+    - cron: "55 4 * * *"    # 6 h en hiver
+    - cron: "55 3 * * *"    # 6 h en été
+    - cron: "55 10 * * *"   # 12 h en hiver
+    - cron: "55 9 * * *"    # 12 h en été
+    - cron: "55 16 * * *"   # 18 h en hiver
+    - cron: "55 15 * * *"   # 18 h en été
+  workflow_dispatch:
+    inputs:
+      creneau:
+        description: "Envoyer maintenant la leçon de quel créneau ?"
+        type: choice
+        default: matin
+        options: [matin, midi, soir]
+
+permissions:
+  contents: read
+
+jobs:
+  envoyer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Envoyer la leçon
+        env:
+          # Sujet ntfy dédié à l'anglais s'il existe, sinon celui des signaux.
+          NTFY_TOPIC: ${{ secrets.NTFY_ANGLAIS || secrets.NTFY_TOPIC }}
+          CRON: ${{ github.event.schedule }}
+          CRENEAU: ${{ inputs.creneau }}
+        run: |
+          if [ -n "$CRENEAU" ]; then
+            python anglais-notifs/envoyer.py --creneau "$CRENEAU"
+          else
+            python anglais-notifs/envoyer.py --cron "$CRON"
+          fi
