@@ -6,6 +6,7 @@ on:
       - claude/hello-claude-hi46j6
     paths:
       - 'anglais-a2/**'
+      - 'anglais-notifs/**'
       - 'signaux/*.py'
       - '.github/workflows/signaux.yml'
   schedule:
@@ -68,6 +69,7 @@ jobs:
 
       - name: Ajouter l'application d'anglais au site
         run: |
+          python outils/lecons_json.py
           cp -r anglais-a2 site/anglais
           sed -i "s/__BUILD__/${GITHUB_SHA::7}/" site/anglais/index.html
           mkdir -p site/anglais/mots
