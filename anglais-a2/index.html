@@ -984,6 +984,7 @@ function vCourse(){
    <div class="card node" style="flex-direction:column;text-align:center;margin:0" onclick="vSceneList()"><div class="ic">💬</div><h3>Mini-conversations</h3><div class="mute">${SCENES.length} situations</div></div>
    <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2;background:var(--soft)" onclick="vToeic()"><div class="ic">🎓</div><h3>TOEIC</h3><div class="mute">7 parties + test express · explications en français</div></div>
    <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2;background:var(--soft)" onclick="vHypno()"><div class="ic">🌙</div><h3>Hypnose</h3><div class="mute">Écoute en boucle anglais → français, toujours différente</div></div>
+   <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2" onclick="vLecons()"><div class="ic">📬</div><h3>Leçons du jour</h3><div class="mute">Mots transparents (-tion, -té → -ty…), les sens de GET, expressions et scènes des notifications</div></div>
    <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2" onclick="startComp()"><div class="ic">🎧</div><h3>Compréhension</h3><div class="mute">Écoute et lecture adaptées à votre niveau</div></div>
    <button class="card node" style="text-align:left;grid-column:span 2;width:100%;font:inherit;color:var(--ink)" onclick="generalMenu()"><div class="ic">📖</div><div><h3>Anglais général · 212 exercices</h3><div class="mute">Grammaire, vocabulaire, conjugaison et compréhension · 34 séries corrigées</div></div></button></div>
   <h2>💼 Votre métier : ${esc(S.job||'finance')}</h2><div class="path" style="margin-bottom:14px">${job.map(x=>node(x[0],x[1])).join('')}
@@ -1445,6 +1446,42 @@ const SCENES=[
 
 const atelierBack='<a class="back" onclick="go(\'course\')">← Parcours</a>';
 function aEnd(title,ok,n,emoji){confetti();$('view').innerHTML=`${atelierBack}<div class="card" style="text-align:center"><div style="font-size:54px">${emoji}</div><h2>${title}</h2><p>${ok}/${n} réussis</p></div>`}
+/* --- Leçons du jour : les mêmes que les notifications de 6 h, 12 h et 18 h (lecons.json) --- */
+const LZ={d:null,cat:'jour'};
+const LZ_CATS=[['jour','📅 Aujourd’hui'],['mots','🔁 Mots transparents'],['get','🔑 Les sens de GET'],['matin','☀️ Expressions'],['midi','🍽️ Verbes à particule'],['soir','🌙 Scènes']];
+async function vLecons(cat){
+  if(cat)LZ.cat=cat;
+  if(!LZ.d){$('view').innerHTML=`${atelierBack}<h2>📬 Leçons du jour</h2><p class="mute">Chargement…</p>`;
+    try{LZ.d=await (await fetch('lecons.json')).json()}catch(e){$('view').innerHTML=`${atelierBack}<h2>📬 Leçons du jour</h2><p>Impossible de charger les leçons. Vérifiez la connexion.</p>`;return}}
+  const d=LZ.d,list=lzList(d,LZ.cat);
+  $('view').innerHTML=`${atelierBack}<h2>📬 Leçons du jour</h2><p class="mute">Les leçons des notifications de 6 h, 12 h et 18 h, à relire à votre rythme. Touchez 🔊 pour écouter, 🐢 pour écouter lentement.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px">${LZ_CATS.map(([k,l])=>`<button class="btn${k===LZ.cat?' primary':''}" style="width:auto;padding:6px 10px;font-size:14px;margin:0" onclick="vLecons('${k}')">${l}</button>`).join('')}</div>
+  ${list.map(([k,x,h])=>lzCard(k,x,h)).join('')}`;
+}
+function lzList(d,cat){
+  if(cat!=='jour')return d[cat].map(x=>[cat,x]);
+  // Même rotation que anglais-notifs/envoyer.py : un jour sur deux, mots transparents (6 h) et GET (12 h).
+  const p=new Date().toLocaleDateString('fr-CA',{timeZone:'Europe/Paris'});
+  const n=Math.round((Date.parse(p)-Date.parse(d.depart))/864e5),m=(a,b)=>((a%b)+b)%b,half=Math.floor(n/2),plus=m(n,2)===1;
+  return [plus?['mots',d.mots[m(half,d.mots.length)],'6 h']:['matin',d.matin[m(half,d.matin.length)],'6 h'],
+          plus?['get',d.get[m(half,d.get.length)],'12 h']:['midi',d.midi[m(half,d.midi.length)],'12 h'],
+          ['soir',d.soir[m(n,d.soir.length)],'18 h']];
+}
+function lzSay(en){return `<span style="white-space:nowrap"><button class="btn" style="width:auto;padding:2px 8px;margin:0 2px;font-size:14px" onclick="say(_t[${T(en)}])">🔊</button><button class="btn" style="width:auto;padding:2px 8px;margin:0;font-size:14px" onclick="say(_t[${T(en)}],true)">🐢</button></span>`}
+function lzCard(k,x,h){
+  const hd=h?`<div class="mute">${h}</div>`:'';
+  if(k==='mots')return `<div class="card">${hd}<h3>🔁 ${esc(x.regle)}</h3><p>${esc(x.expl)}</p>
+    ${x.paires.map(([a,b])=>`<div style="margin:6px 0">• ${esc(a)} → <b>${esc(b)}</b> ${lzSay(/[«=]/.test(b)?a:b.split(' (')[0])}</div>`).join('')}
+    <div class="tip">⚠️ ${esc(x.tip)}</div></div>`;
+  if(k==='soir')return `<div class="card">${hd}<h3>🌙 ${esc(x.lieu)}</h3>
+    ${x.lignes.map(([q,s])=>`<div style="margin:6px 0"><b>${esc(q)} :</b> ${esc(s)} ${lzSay(s)}</div>`).join('')}
+    <p>🔑 ${esc(x.cle)}</p><div class="tip">💡 ${esc(x.tip)}</div></div>`;
+  const ic={matin:'☀️',midi:'🍽️',get:'🔑'}[k];
+  return `<div class="card">${hd}<h3>${ic} ${esc(x.en)}</h3><p><b>🇫🇷 ${esc(x.fr)}</b></p><p class="mute">📍 ${esc(x.ctx)}</p>
+    ${x.ex.map(([a,b])=>`<div style="margin:6px 0">• ${esc(a)} ${lzSay(a)}<br><span class="mute">→ ${esc(b)}</span></div>`).join('')}
+    <div class="tip">⚠️ ${esc(x.tip)}</div></div>`;
+}
+
 
 /* --- Prononciation --- */
 function vPronList(){
