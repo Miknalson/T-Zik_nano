@@ -19,7 +19,7 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from lecons import MATIN, MIDI, SOIR  # noqa: E402
+from lecons import GET, MATIN, MIDI, MOTS_TRANSPARENTS, SOIR  # noqa: E402
 
 PARIS = ZoneInfo("Europe/Paris")
 APPLI = "https://miknalson.github.io/T-Zik_nano/anglais/"
@@ -46,19 +46,41 @@ def numero(jour, taille):
     return (jour - DEPART).days % taille
 
 
+def numero_alterne(jour, taille):
+    """Les jours impairs de la rotation : n° de la leçon dans la liste « en plus »."""
+    return ((jour - DEPART).days // 2) % taille
+
+
+def jour_en_plus(jour):
+    return (jour - DEPART).days % 2 == 1
+
+
+def lecon(titre, liste, defi):
+    en, fr, contexte, exemples, piege = liste
+    corps = [f"🇫🇷 {fr}", "", f"📍 Quand l'utiliser : {contexte}", "", "💬 Exemples :"]
+    corps += [f"• {a}\n   → {b}" for a, b in exemples]
+    corps += ["", f"⚠️ À savoir : {piege}", "", defi]
+    return titre + en, corps
+
+
 def message(creneau, jour):
-    if creneau == "matin":
-        en, fr, contexte, exemples, piege = MATIN[numero(jour, len(MATIN))]
-        titre = f"☀️ Expression du matin : {en}"
-        corps = [f"🇫🇷 {fr}", "", f"📍 Quand l'utiliser : {contexte}", "", "💬 Exemples :"]
-        corps += [f"• {a}\n   → {b}" for a, b in exemples]
-        corps += ["", f"⚠️ À savoir : {piege}", "", "🗣️ Dis la 1re phrase 3 fois à voix haute, lentement."]
+    if creneau == "matin" and jour_en_plus(jour):
+        regle, explication, paires, piege = MOTS_TRANSPARENTS[numero_alterne(jour, len(MOTS_TRANSPARENTS))]
+        titre = f"🔁 Mots transparents : {regle}"
+        corps = [explication, ""]
+        corps += [f"• {fr} → {en}" for fr, en in paires]
+        defi = ("🔎 Défi : repère un autre faux ami aujourd'hui." if "Faux amis" in regle
+                else "🔎 Défi : trouve 2 autres mots qui suivent cette règle aujourd'hui.")
+        corps += ["", f"⚠️ À savoir : {piege}", "", defi]
+    elif creneau == "matin":
+        titre, corps = lecon("☀️ Expression du matin : ", MATIN[numero_alterne(jour, len(MATIN))],
+                             "🗣️ Dis la 1re phrase 3 fois à voix haute, lentement.")
+    elif creneau == "midi" and jour_en_plus(jour):
+        titre, corps = lecon("🔑 Les sens de GET : ", GET[numero_alterne(jour, len(GET))],
+                             "✍️ Défi : fais une phrase sur TA journée avec ce « get ».")
     elif creneau == "midi":
-        en, fr, contexte, exemples, piege = MIDI[numero(jour, len(MIDI))]
-        titre = f"🍽️ Verbe du midi : {en}"
-        corps = [f"🇫🇷 {fr}", "", f"📍 Contexte : {contexte}", "", "💬 Exemples :"]
-        corps += [f"• {a}\n   → {b}" for a, b in exemples]
-        corps += ["", f"⚠️ À savoir : {piege}", "", "✍️ Défi : écris une phrase sur TA journée avec ce verbe."]
+        titre, corps = lecon("🍽️ Verbe du midi : ", MIDI[numero_alterne(jour, len(MIDI))],
+                             "✍️ Défi : écris une phrase sur TA journée avec ce verbe.")
     else:
         lieu, repliques, cle, astuce = SOIR[numero(jour, len(SOIR))]
         titre = f"🌙 Scène du soir : {lieu}"
