@@ -968,6 +968,7 @@ function vHome(){
    <div class="step ${s3?'done':''}"><div class="ic">${s3?'✓':'🤖'}</div><div class="tx"><b>Parler avec le tuteur</b><span class="mute">${s3?'Bravo !':'3 réponses à voix haute ('+Math.min(d.turns,3)+'/3)'}</span></div>${s3?'':`<button class="btn primary" onclick="scen='${u.id}';go('chat')">Go</button>`}</div>
   </div>
   <div class="card node" onclick="vLecons('jour')" style="cursor:pointer"><div class="ic">📬</div><div style="flex:1;min-width:0"><h3>Leçons du jour</h3><div class="mute">Les 3 leçons de vos notifications · terminaisons (-tion, -té → -ty…) · les sens de GET</div></div></div>
+  <div class="card node" onclick="tab='course';cur=null;drawNav();vCent()" style="cursor:pointer"><div class="ic">💯</div><div style="flex:1;min-width:0"><h3>Les 100 mots</h3><div class="mute">Les mots les plus utiles au quotidien, à apprendre par cœur · 10 cartes par jour</div></div></div>
   <div class="card node" onclick="openBasics()" style="cursor:pointer"><div class="ic">🧑‍🏫</div><div style="flex:1;min-width:0"><h3>Les bases avec Emma</h3><div class="mute">Elle mime chaque mot : ${basicsTotal()} mots appris · prochaine leçon : ${nextBasics().t}</div></div></div>
   <div class="card"><h3>💡 Conseil du professeur</h3><p style="margin:6px 0 0">${TIPS[new Date().getDate()%TIPS.length]}</p></div>`;
 }
@@ -985,6 +986,7 @@ function vCourse(){
    <div class="card node" style="flex-direction:column;text-align:center;margin:0" onclick="vSceneList()"><div class="ic">💬</div><h3>Mini-conversations</h3><div class="mute">${SCENES.length} situations</div></div>
    <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2;background:var(--soft)" onclick="vToeic()"><div class="ic">🎓</div><h3>TOEIC</h3><div class="mute">7 parties + test express · explications en français</div></div>
    <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2;background:var(--soft)" onclick="vHypno()"><div class="ic">🌙</div><h3>Hypnose</h3><div class="mute">Écoute en boucle anglais → français, toujours différente</div></div>
+   <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2;background:var(--soft)" onclick="vCent()"><div class="ic">💯</div><h3>Les 100 mots</h3><div class="mute">Les plus utiles au quotidien · en phrase, traduite · cartes à réviser</div></div>
    <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2" onclick="vLivres()"><div class="ic">📚</div><h3>Bibliothèque · 14 livres</h3><div class="mute">Un livre par jour, 10 à 15 min · touchez un mot : la phrase est traduite et le mot surligné</div></div>
    <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2" onclick="vLecons()"><div class="ic">📬</div><h3>Terminaisons, GET et leçons du jour</h3><div class="mute">-tion, -té → -ty, -eux → -ous… · les sens de GET · expressions et scènes des notifications</div></div>
    <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2" onclick="startComp()"><div class="ic">🎧</div><h3>Compréhension</h3><div class="mute">Écoute et lecture adaptées à votre niveau</div></div>
@@ -1484,6 +1486,78 @@ function lzCard(k,x,h){
     <div class="tip">⚠️ ${esc(x.tip)}</div></div>`;
 }
 
+/* --- Les 100 mots : les mots les plus utiles de l'anglais parlé, à apprendre par cœur (cent-mots.json) --- */
+// Révision espacée : une case par mot (0 = nouveau). Bonne réponse → case suivante, sinon retour à la case 1.
+const CM={d:null,q:[],i:0,ok:0,show:false};
+const CM_GAP=[0,1,3,7,16,35];             // jours avant la prochaine révision, selon la case
+const cmDay=()=>Math.round(Date.parse(new Date().toLocaleDateString('fr-CA'))/864e5);
+const cmSt=en=>(S.cent=S.cent||{})[en];
+const cmKnown=en=>{const s=cmSt(en);return !!s&&s.b>=3};
+const cmDue=()=>cmAll().filter(m=>{const s=cmSt(m.en);return s&&s.d<=cmDay()});
+const cmAll=()=>CM.d.series.flatMap((s,k)=>s.mots.map(m=>Object.assign({k},m)));
+// [mot] dans une phrase → mot surligné, pour voir le mot ET son contexte.
+const cmHl=t=>esc(t).replace(/\[(.+?)\]/g,'<b style="background:var(--warn);color:#111;border-radius:6px;padding:0 4px">$1</b>');
+const cmPlain=t=>t.replace(/[\[\]]/g,'');
+function cmSay(t){return `<span style="white-space:nowrap"><button class="btn" style="width:auto;padding:2px 8px;margin:0 2px;font-size:14px;min-height:32px" onclick="event.stopPropagation();say(_t[${T(t)}])">🔊</button><button class="btn" style="width:auto;padding:2px 8px;margin:0;font-size:14px;min-height:32px" onclick="event.stopPropagation();say(_t[${T(t)}],true)">🐢</button></span>`}
+async function cmLoad(){
+  if(CM.d)return true;
+  $('view').innerHTML=`${atelierBack}<h2>💯 Les 100 mots</h2><p class="mute">Chargement…</p>`;
+  try{CM.d=await (await fetch('cent-mots.json')).json();return true}
+  catch(e){$('view').innerHTML=`${atelierBack}<h2>💯 Les 100 mots</h2><p>Impossible de charger les mots. Vérifiez la connexion.</p>`;return false}
+}
+async function vCent(){
+  if(!await cmLoad())return;
+  const all=cmAll(),known=all.filter(m=>cmKnown(m.en)).length,seen=all.filter(m=>cmSt(m.en)).length,due=cmDue().length;
+  $('view').innerHTML=`${atelierBack}<h2>💯 Les 100 mots</h2>
+  <p class="mute">Les mots qui reviennent sans arrêt dans l’anglais de tous les jours. Chaque mot est montré dans une phrase : touchez la phrase pour voir sa traduction, le mot reste surligné.</p>
+  <div class="card"><div class="row" style="justify-content:space-between;margin:0"><b>Par cœur : ${known}/100</b><span class="mute">${seen} vus</span></div>
+   <div class="bar" style="margin:8px 0 12px"><i style="width:${known}%"></i></div>
+   <button class="btn primary" style="width:100%" onclick="cmStart()">🃏 ${due?`Réviser ${Math.min(due,10)} mot${due>1?'s':''}`:seen<100?'10 mots du jour':'Réviser 10 mots'}</button>
+   <div class="mute" style="margin-top:8px;font-size:14px">10 cartes par séance. Un mot est « par cœur » après 3 bonnes réponses espacées de plusieurs jours.</div></div>
+  ${CM.d.series.map((s,k)=>{const n=s.mots.filter(m=>cmKnown(m.en)).length;
+    return `<div class="card node" style="cursor:pointer" onclick="vCentSerie(${k})"><div class="ic">${s.ic}</div><div style="flex:1;min-width:0"><h3>${k+1}. ${esc(s.titre)}</h3><div class="mute">${s.mots.map(m=>m.en).join(' · ')}</div><div class="mute">${n}/10 par cœur</div></div></div>`}).join('')}
+  <p class="mute" style="font-size:13px">${esc(CM.d.source)}</p>`;
+}
+async function vCentSerie(k){
+  if(!await cmLoad())return;
+  const s=CM.d.series[k];
+  $('view').innerHTML=`<a class="back" onclick="vCent()">← Les 100 mots</a><h2>${s.ic} ${esc(s.titre)}</h2><p class="mute">Touchez une phrase pour la traduire.</p>
+  ${s.mots.map((m,j)=>`<div class="card"><div class="row" style="justify-content:space-between;margin:0"><h3 style="margin:0">${esc(m.en)} ${cmKnown(m.en)?'✅':''}</h3>${cmSay(m.en)}</div>
+    <p style="margin:6px 0"><b>🇫🇷 ${esc(m.fr)}</b></p>
+    <div onclick="this.querySelector('.tr').style.display='block'" style="cursor:pointer;background:var(--soft);border-radius:12px;padding:8px 10px">${cmHl(m.ex)} ${cmSay(cmPlain(m.ex))}<div class="tr mute" style="display:none;margin-top:4px">→ ${cmHl(m.exfr)}</div></div>
+    ${m.tip?`<div class="tip">💡 ${esc(m.tip)}</div>`:''}</div>`).join('')}
+  <button class="btn primary" style="width:100%" onclick="cmStart(${k})">🃏 Tester ces 10 mots</button>`;
+}
+async function cmStart(k){
+  if(!await cmLoad())return;
+  const all=cmAll(),day=cmDay();let q;
+  if(k!==undefined)q=all.filter(m=>m.k===k);
+  else{
+    q=cmDue().sort((a,b)=>cmSt(a.en).d-cmSt(b.en).d).slice(0,10);
+    if(q.length<10)q=q.concat(all.filter(m=>!cmSt(m.en)).slice(0,10-q.length));   // nouveaux mots, dans l'ordre des séries
+    if(q.length<10)q=q.concat(all.filter(m=>!q.includes(m)).sort((a,b)=>cmSt(a.en).d-cmSt(b.en).d).slice(0,10-q.length));
+  }
+  CM.q=q.sort(()=>Math.random()-.5);CM.i=0;CM.ok=0;CM.show=false;CM.day=day;showCent();
+}
+function showCent(){
+  if(CM.i>=CM.q.length){const n=CM.q.length;addXP(10+CM.ok,'atelier','cent');if(CM.ok/n>=.8)confetti();
+    const known=cmAll().filter(m=>cmKnown(m.en)).length;
+    $('view').innerHTML=`<a class="back" onclick="vCent()">← Les 100 mots</a><div class="card" style="text-align:center"><div style="font-size:54px">${CM.ok/n>=.8?'🏆':'💪'}</div><h2>${CM.ok}/${n} sus</h2><p>Par cœur : <b>${known}/100</b></p><p class="mute">Les mots ratés reviennent demain, les autres dans quelques jours.</p><button class="btn primary" style="width:100%" onclick="vCent()">Terminer</button></div>`;return}
+  const m=CM.q[CM.i],fr=CM.i%2===1&&cmSt(m.en)&&cmSt(m.en).b>=1;   // un mot déjà vu sur deux : sens français → anglais
+  $('view').innerHTML=`<a class="back" onclick="vCent()">← Les 100 mots</a><div class="card"><div class="mute">${CM.i+1}/${CM.q.length} · ${fr?'Comment dit-on en anglais ?':'Que veut dire ce mot ?'}</div><div class="bar" style="margin:6px 0 14px"><i style="width:${CM.i/CM.q.length*100}%"></i></div>
+   <div style="text-align:center;font-size:34px;font-weight:800;margin:10px 0">${fr?esc(m.fr):esc(m.en)+' '+cmSay(m.en)}</div>
+   <div style="background:var(--soft);border-radius:12px;padding:10px">${fr?cmHl(m.exfr):cmHl(m.ex)+' '+cmSay(cmPlain(m.ex))}</div>
+   ${CM.show?`<div style="margin-top:12px;text-align:center"><div style="font-size:26px;font-weight:800">${fr?esc(m.en)+' '+cmSay(m.en):'🇫🇷 '+esc(m.fr)}</div>
+     <div class="mute" style="margin-top:6px">${fr?cmHl(m.ex):'→ '+cmHl(m.exfr)}</div></div>${m.tip?`<div class="tip">💡 ${esc(m.tip)}</div>`:''}
+     <div class="row" style="gap:8px;margin-top:12px"><button class="btn" style="flex:1" onclick="cmAns(false)">🔁 À revoir</button><button class="btn primary" style="flex:1" onclick="cmAns(true)">✅ Je savais</button></div>`
+   :`<button class="btn primary" style="width:100%;margin-top:14px" onclick="CM.show=true;showCent()">Voir la réponse</button><div class="mute" style="margin-top:8px;font-size:14px">Dites la réponse à voix haute avant de regarder.</div>`}</div>`;
+  if(!fr&&!CM.show)say(m.en);
+}
+function cmAns(ok){
+  const m=CM.q[CM.i],s=cmSt(m.en)||{b:0,d:0},day=cmDay();
+  if(s.d<=day||!s.b){s.b=ok?Math.min(s.b+1,CM_GAP.length-1):1;s.d=day+(ok?CM_GAP[s.b]:1)}   // une carte révisée en avance ne monte pas de case
+  S.cent[m.en]=s;if(ok)CM.ok++;save();CM.i++;CM.show=false;showCent();
+}
 
 /* --- Prononciation --- */
 function vPronList(){
