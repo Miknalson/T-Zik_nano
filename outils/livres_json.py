@@ -7,6 +7,8 @@ puis « --- », puis des phrases :
   G: expression anglaise = son sens ici ; autre = autre sens
 Une ligne « ## » commence un nouveau paragraphe. Le sens donné dans G doit si possible
 apparaître tel quel dans FR : l'appli le surligne alors dans la traduction.
+Après la ligne « ##QUIZ » viennent les questions de fin de lecture :
+  Q: question | bonne réponse | mauvaise | mauvaise | explication en français
 """
 import json, pathlib, sys
 
@@ -23,12 +25,17 @@ def convertir(path):
     for k in ('jour', 'min'):
         d[k] = int(d[k])
     d['id'] = path.stem
-    paras, cur, s, alertes = [], [], None, []
+    paras, cur, s, alertes, quiz = [], [], None, [], []
     for line in body.splitlines():
         line = line.strip()
         if not line:
             continue
-        if line == '##':
+        if line.startswith('Q:'):
+            q, bonne, *faux, why = (x.strip() for x in line[2:].split('|'))
+            quiz.append({'q': q, 'a': bonne, 'c': [bonne, *faux], 'why': why})
+        elif line == '##QUIZ':
+            continue
+        elif line == '##':
             if cur:
                 paras.append(cur)
             cur = []
@@ -49,6 +56,9 @@ def convertir(path):
     if cur:
         paras.append(cur)
     d['paras'] = paras
+    d['quiz'] = quiz
+    if len(quiz) < 3:
+        alertes.append(f'{path.name}: seulement {len(quiz)} questions')
     mots = sum(len(x['en'].split()) for p in paras for x in p)
     return d, mots, alertes
 

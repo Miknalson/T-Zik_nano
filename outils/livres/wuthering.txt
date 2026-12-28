@@ -72,3 +72,8 @@ G: circumstance = détail ; determined me = m’a décidé ; accept = accepter
 EN: I felt interested in a man who seemed more exaggeratedly reserved than myself.
 FR: je me suis intéressé à un homme qui semblait encore plus exagérément réservé que moi.
 G: felt interested in = je me suis intéressé à ; seemed = semblait ; exaggeratedly = exagérément ; reserved = réservé ; than myself = que moi
+##QUIZ
+Q: Who is Mr. Heathcliff? | Lockwood's landlord | Lockwood's brother | A servant | « a visit to my landlord » : Heathcliff est son propriétaire.
+Q: What does Lockwood like about the place? | It is far from society | It is near a big city | It has many neighbours | « so completely removed from the stir of society » : loin de l’agitation du monde.
+Q: How does Heathcliff say walk in? | With closed teeth, not friendly | With a big smile | Very politely | « The walk in was uttered with closed teeth » : il le dit les dents serrées, comme « allez au diable ».
+Q: Why does Lockwood accept the invitation? | Heathcliff seems even more reserved than him, and that interests him | He is hungry | It is raining | « I felt interested in a man who seemed more exaggeratedly reserved than myself. »

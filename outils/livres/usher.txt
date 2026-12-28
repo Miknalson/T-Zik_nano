@@ -67,3 +67,8 @@ G: wildly = terriblement ; importunate = pressant ; nature = ton ; had admitted 
 EN: The MS gave evidence of nervous agitation.
 FR: Le manuscrit montrait une agitation nerveuse.
 G: MS = manuscrit ; gave evidence of = montrait ; nervous agitation = agitation nerveuse
+##QUIZ
+Q: How does the narrator travel to the house? | On horseback | By train | On foot | « I had been passing alone, on horseback » : il voyage seul, à cheval.
+Q: What does he feel when he first sees the house? | A deep sadness | Joy | Curiosity only | « a sense of insufferable gloom pervaded my spirit » : une tristesse insupportable l’envahit.
+Q: What do the windows look like? | Empty eyes | Open doors | Bright lights | « the vacant eye-like windows » : des fenêtres vides qui ressemblent à des yeux.
+Q: Why has he come to the house? | His old friend sent him a letter asking for help | He wants to buy it | He is lost | Roderick Usher, son ami d’enfance, lui a écrit une lettre pressante qui demandait une visite en personne (« a personal reply »).

@@ -91,3 +91,8 @@ G: cries = pleure ; friend's hands = les mains de son ami ; decides = décide ; 
 EN: The old man has lost the fish, but he has not lost his courage.
 FR: Le vieil homme a perdu le poisson, mais il n’a pas perdu son courage.
 G: has lost = a perdu ; courage = courage
+##QUIZ
+Q: How long has Santiago gone without catching a fish? | 84 days | 8 days | 2 days | « For eighty-four days, he has not caught a single fish » : depuis 84 jours, il n’a rien pris.
+Q: Who still believes in the old man? | Manolin, a young boy | The other fishermen | His parents | « Only one person still believes in him: a young boy called Manolin. »
+Q: What happens to the big fish on the way home? | Sharks eat it | It escapes | Santiago sells it | « the blood in the water brings the sharks » : les requins dévorent le poisson, il ne reste que le squelette.
+Q: What has the old man NOT lost at the end? | His courage | His boat | The fish | Dernière phrase : « he has not lost his courage » (il n’a pas perdu son courage).

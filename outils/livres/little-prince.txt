@@ -73,3 +73,8 @@ G: One evening = Un soir ; leaves = s’en va ; never sees him again = ne le rev
 EN: But now, when the pilot looks at the night sky, he listens to the stars, and they all seem to laugh.
 FR: Mais maintenant, quand le pilote regarde le ciel la nuit, il écoute les étoiles, et elles semblent toutes rire.
 G: night sky = ciel la nuit ; listens to = écoute ; seem to laugh = semblent toutes rire
+##QUIZ
+Q: Where does the pilot meet the little prince? | In the desert | In the city | On a planet | Son avion tombe en panne « in the Sahara desert ».
+Q: What does the little prince ask for first? | A drawing of a sheep | Water | A plane | « Please, draw me a sheep! »
+Q: Why does the prince like the box drawing? | He can imagine the sheep inside | The box is beautiful | It is very big | Le pilote dit « The sheep you want is inside » : le garçon imagine son mouton dans la caisse.
+Q: What secret does the fox give him? | You see well only with your heart | Stars can talk | Flowers are dangerous | « you can only see well with your heart, because the most important things are invisible to the eyes ».

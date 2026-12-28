@@ -70,3 +70,8 @@ G: planned = comptais ; mine = le mien ; new music = partitions neuves ; sigh = 
 EN: "I shall get a nice box of Faber's drawing pencils; I really need them," said Amy decidedly.
 FR: « Moi, je vais m’acheter une belle boîte de crayons à dessin Faber ; j’en ai vraiment besoin », dit Amy d’un ton décidé.
 G: I shall get = je vais m’acheter ; nice = belle ; drawing pencils = crayons à dessin ; really need = j’en ai vraiment besoin ; decidedly = d’un ton décidé
+##QUIZ
+Q: Why will there be no presents this Christmas? | Times are hard and their father is at the war | The girls were naughty | The shops are closed | Leur mère pense que l’hiver sera dur pour tous, et leur père est « far away, where the fighting was ».
+Q: Who is happy with what they have? | Beth | Amy | Meg | Beth dit « We've got Father and Mother, and each other » « contentedly » (contente).
+Q: What does Jo want to buy? | A book | Drawing pencils | New music | Jo, « a bookworm », veut acheter le livre Undine and Sintram.
+Q: How much money does each girl have? | One dollar | Ten dollars | Nothing | « We've each got a dollar » : chacune a un dollar.

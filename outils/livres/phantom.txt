@@ -67,3 +67,8 @@ G: as = comme ; the first to believe = la première à croire ; in general = en 
 EN: "Have you seen him?"
 FR: « Vous l’avez vu ? »
 G: Have you seen him = Vous l’avez vu
+##QUIZ
+Q: What is happening at the Opera that evening? | A last gala for the managers who are leaving | A wedding | A fire | Les directeurs donnent « a last gala performance to mark their retirement » : un gala d’adieu.
+Q: Why do the young dancers run into Sorelli's room? | They are frightened | They want to sing | They are looking for the managers | Certaines rient de façon forcée, d’autres poussent « cries of terror » : elles ont peur.
+Q: What does little Jammes say? | It's the ghost! | It's the manager! | It's a fire! | « It's the ghost! » Puis elle ferme la porte à clé.
+Q: What do we learn about Sorelli? | She is very superstitious | She is not afraid of anything | She hates dancing | « Sorelli was very superstitious » : elle croit aux fantômes.

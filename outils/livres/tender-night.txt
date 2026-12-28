@@ -69,3 +69,8 @@ G: works as = travaille comme ; small towns = petites villes ; slowly = peu à p
 EN: The book is about love, money and the price of saving someone else.
 FR: Le livre parle d’amour, d’argent et du prix à payer pour sauver quelqu’un d’autre.
 G: is about = parle d’ ; price = prix à payer ; saving = sauver ; someone else = quelqu’un d’autre
+##QUIZ
+Q: Who is Rosemary Hoyt? | A young American actress | A doctor | Nicole's sister | « A young American actress, Rosemary Hoyt » : elle a dix-huit ans et elle est devenue célèbre grâce à un film.
+Q: What is Dick Diver's job? | Doctor | Actor | Writer | « Dick Diver, a charming doctor ».
+Q: What is the Divers' secret? | Nicole was Dick's patient before she became his wife | They are poor | They are brother and sister | Nicole était patiente dans une clinique en Suisse ; Dick était son médecin, puis il l’a épousée.
+Q: What happens to Dick at the end? | He goes back to America alone | He becomes rich | He marries Rosemary | « Dick goes back to America alone » et peu à peu les gens l’oublient.
