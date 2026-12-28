@@ -1,0 +1,765 @@
+{
+ "source": "Mots parmi les plus fréquents de l'anglais parlé (conversation), choisis pour leur utilité au quotidien.",
+ "series": [
+  {
+   "titre": "Les verbes de tous les jours (1)",
+   "ic": "🏃",
+   "mots": [
+    {
+     "en": "be",
+     "fr": "être",
+     "ex": "I [am] tired today.",
+     "exfr": "Je [suis] fatigué aujourd'hui.",
+     "tip": "Pour l'âge et la faim : I am 30, I am hungry (pas « I have »)."
+    },
+    {
+     "en": "have",
+     "fr": "avoir ; prendre (un repas)",
+     "ex": "We [have] lunch at noon.",
+     "exfr": "Nous [prenons] le déjeuner à midi.",
+     "tip": "have breakfast / lunch / a shower : « prendre » se dit have."
+    },
+    {
+     "en": "do",
+     "fr": "faire (une tâche) ; sert aussi aux questions",
+     "ex": "What do you [do] on Sundays?",
+     "exfr": "Qu'est-ce que tu [fais] le dimanche ?",
+     "tip": "do = faire une activité ; make = fabriquer, créer."
+    },
+    {
+     "en": "go",
+     "fr": "aller",
+     "ex": "I [go] to work by bus.",
+     "exfr": "Je [vais] au travail en bus.",
+     "tip": "go home, sans « to » : I go home."
+    },
+    {
+     "en": "get",
+     "fr": "obtenir, recevoir ; devenir ; arriver",
+     "ex": "I [got] your message this morning.",
+     "exfr": "J'[ai reçu] ton message ce matin.",
+     "tip": "get + adjectif = devenir : get tired, get better. get home = arriver chez soi."
+    },
+    {
+     "en": "make",
+     "fr": "faire, fabriquer ; rendre",
+     "ex": "She [makes] coffee every morning.",
+     "exfr": "Elle [fait] du café tous les matins.",
+     "tip": "make a mistake, make a decision, make money."
+    },
+    {
+     "en": "take",
+     "fr": "prendre ; durer (temps)",
+     "ex": "It [takes] ten minutes to walk there.",
+     "exfr": "Il [faut] dix minutes pour y aller à pied.",
+     "tip": "It takes + durée = il faut (tant de temps)."
+    },
+    {
+     "en": "know",
+     "fr": "savoir ; connaître",
+     "ex": "I don't [know] his name.",
+     "exfr": "Je ne [connais] pas son nom.",
+     "tip": "Un seul verbe pour savoir ET connaître. Le k ne se prononce pas : « no »."
+    },
+    {
+     "en": "think",
+     "fr": "penser, croire",
+     "ex": "I [think] it's a good idea.",
+     "exfr": "Je [pense] que c'est une bonne idée.",
+     "tip": "think about = penser à (réfléchir) ; th : langue entre les dents."
+    },
+    {
+     "en": "want",
+     "fr": "vouloir",
+     "ex": "Do you [want] some water?",
+     "exfr": "Tu [veux] de l'eau ?",
+     "tip": "want to + verbe : I want to go. Plus poli : I'd like."
+    }
+   ]
+  },
+  {
+   "titre": "Les verbes de tous les jours (2)",
+   "ic": "🗣️",
+   "mots": [
+    {
+     "en": "need",
+     "fr": "avoir besoin de",
+     "ex": "I [need] a break.",
+     "exfr": "J'[ai besoin d']une pause.",
+     "tip": "need to + verbe : I need to call him = je dois l'appeler."
+    },
+    {
+     "en": "say",
+     "fr": "dire (des mots)",
+     "ex": "What did he [say]?",
+     "exfr": "Qu'est-ce qu'il a [dit] ?",
+     "tip": "say something ; tell someone. On ne dit pas « say me »."
+    },
+    {
+     "en": "tell",
+     "fr": "dire à quelqu'un, raconter",
+     "ex": "Can you [tell] me the time?",
+     "exfr": "Tu peux me [dire] l'heure ?",
+     "tip": "tell + personne : tell me, tell her. tell a story = raconter une histoire."
+    },
+    {
+     "en": "see",
+     "fr": "voir ; comprendre",
+     "ex": "I [see] what you mean.",
+     "exfr": "Je [vois] ce que tu veux dire.",
+     "tip": "See you! = À plus ! / À bientôt !"
+    },
+    {
+     "en": "look",
+     "fr": "regarder ; avoir l'air",
+     "ex": "You [look] tired.",
+     "exfr": "Tu [as l'air] fatigué.",
+     "tip": "look at = regarder ; look for = chercher ; look like = ressembler à."
+    },
+    {
+     "en": "come",
+     "fr": "venir",
+     "ex": "Can you [come] tomorrow?",
+     "exfr": "Tu peux [venir] demain ?",
+     "tip": "Come on! = Allez ! / Vas-y !"
+    },
+    {
+     "en": "give",
+     "fr": "donner",
+     "ex": "[Give] me five minutes.",
+     "exfr": "[Donne]-moi cinq minutes.",
+     "tip": "give back = rendre ; give up = abandonner."
+    },
+    {
+     "en": "find",
+     "fr": "trouver",
+     "ex": "I can't [find] my keys.",
+     "exfr": "Je ne [trouve] pas mes clés.",
+     "tip": "find out = découvrir, apprendre une info."
+    },
+    {
+     "en": "feel",
+     "fr": "se sentir ; ressentir",
+     "ex": "I [feel] better today.",
+     "exfr": "Je me [sens] mieux aujourd'hui.",
+     "tip": "feel like + -ing = avoir envie de : I feel like eating pizza."
+    },
+    {
+     "en": "try",
+     "fr": "essayer",
+     "ex": "[Try] again!",
+     "exfr": "[Essaie] encore !",
+     "tip": "try on = essayer (un vêtement)."
+    }
+   ]
+  },
+  {
+   "titre": "Les verbes de tous les jours (3)",
+   "ic": "🛠️",
+   "mots": [
+    {
+     "en": "use",
+     "fr": "utiliser, se servir de",
+     "ex": "Can I [use] your phone?",
+     "exfr": "Je peux [utiliser] ton téléphone ?",
+     "tip": "used to + verbe = avant, j'avais l'habitude : I used to smoke."
+    },
+    {
+     "en": "work",
+     "fr": "travailler ; marcher (fonctionner)",
+     "ex": "My phone doesn't [work].",
+     "exfr": "Mon téléphone ne [marche] pas.",
+     "tip": "work = aussi « fonctionner » : It works! = Ça marche !"
+    },
+    {
+     "en": "call",
+     "fr": "appeler ; téléphoner",
+     "ex": "I'll [call] you tonight.",
+     "exfr": "Je t'[appelle] ce soir.",
+     "tip": "call + personne, sans « to » : call me."
+    },
+    {
+     "en": "ask",
+     "fr": "demander",
+     "ex": "Can I [ask] you a question?",
+     "exfr": "Je peux te [poser] une question ?",
+     "tip": "ask for = demander quelque chose : ask for help."
+    },
+    {
+     "en": "keep",
+     "fr": "garder ; continuer à",
+     "ex": "[Keep] the change.",
+     "exfr": "[Gardez] la monnaie.",
+     "tip": "keep + -ing = continuer à : keep going = continue."
+    },
+    {
+     "en": "let",
+     "fr": "laisser, permettre",
+     "ex": "[Let] me help you.",
+     "exfr": "[Laisse]-moi t'aider.",
+     "tip": "Let's go! = Allons-y ! (let's = let us)."
+    },
+    {
+     "en": "put",
+     "fr": "mettre, poser",
+     "ex": "[Put] your bag here.",
+     "exfr": "[Pose] ton sac ici.",
+     "tip": "put on = mettre (un vêtement) ; put off = repousser."
+    },
+    {
+     "en": "mean",
+     "fr": "vouloir dire, signifier",
+     "ex": "What does this word [mean]?",
+     "exfr": "Que [veut dire] ce mot ?",
+     "tip": "I mean… = Je veux dire… (très utilisé pour se corriger)."
+    },
+    {
+     "en": "leave",
+     "fr": "partir, quitter ; laisser",
+     "ex": "I [leave] work at six.",
+     "exfr": "Je [quitte] le travail à six heures.",
+     "tip": "leave = partir ; live = vivre. Le i de leave est long : « liive »."
+    },
+    {
+     "en": "help",
+     "fr": "aider",
+     "ex": "Can you [help] me, please?",
+     "exfr": "Tu peux m'[aider], s'il te plaît ?",
+     "tip": "Help yourself! = Servez-vous !"
+    }
+   ]
+  },
+  {
+   "titre": "Questions et liens",
+   "ic": "❓",
+   "mots": [
+    {
+     "en": "what",
+     "fr": "que, quoi, quel",
+     "ex": "[What] time is it?",
+     "exfr": "[Quelle] heure est-il ?",
+     "tip": "What about you? = Et toi ?"
+    },
+    {
+     "en": "who",
+     "fr": "qui",
+     "ex": "[Who] is this?",
+     "exfr": "[Qui] est-ce ?",
+     "tip": "Le w ne se prononce pas : « hou »."
+    },
+    {
+     "en": "where",
+     "fr": "où",
+     "ex": "[Where] do you live?",
+     "exfr": "[Où] habites-tu ?",
+     "tip": "Ne pas confondre where (où) et were (étaient)."
+    },
+    {
+     "en": "when",
+     "fr": "quand",
+     "ex": "[When] does the shop close?",
+     "exfr": "[Quand] le magasin ferme-t-il ?",
+     "tip": "Après when, pas de futur : Call me when you arrive."
+    },
+    {
+     "en": "why",
+     "fr": "pourquoi",
+     "ex": "[Why] are you late?",
+     "exfr": "[Pourquoi] es-tu en retard ?",
+     "tip": "Why not? = Pourquoi pas ?"
+    },
+    {
+     "en": "how",
+     "fr": "comment ; combien (how much / many)",
+     "ex": "[How] are you?",
+     "exfr": "[Comment] vas-tu ?",
+     "tip": "How much? = combien (prix) ; How long? = combien de temps."
+    },
+    {
+     "en": "which",
+     "fr": "lequel, quel (parmi un choix)",
+     "ex": "[Which] one do you want?",
+     "exfr": "[Lequel] veux-tu ?",
+     "tip": "which = choix limité ; what = question ouverte."
+    },
+    {
+     "en": "because",
+     "fr": "parce que",
+     "ex": "I'm late [because] of the traffic.",
+     "exfr": "Je suis en retard [à cause] des bouchons.",
+     "tip": "because of + nom = à cause de. À l'oral : 'cause."
+    },
+    {
+     "en": "if",
+     "fr": "si",
+     "ex": "[If] it rains, we stay home.",
+     "exfr": "[S']il pleut, on reste à la maison.",
+     "tip": "Après if, pas de will : if it rains (pas « if it will rain »)."
+    },
+    {
+     "en": "but",
+     "fr": "mais",
+     "ex": "It's small [but] nice.",
+     "exfr": "C'est petit [mais] sympa.",
+     "tip": "but = aussi « sauf » : everyone but me."
+    }
+   ]
+  },
+  {
+   "titre": "Le temps qui passe",
+   "ic": "⏰",
+   "mots": [
+    {
+     "en": "now",
+     "fr": "maintenant",
+     "ex": "I'm busy right [now].",
+     "exfr": "Je suis occupé en ce [moment].",
+     "tip": "right now = tout de suite / en ce moment."
+    },
+    {
+     "en": "then",
+     "fr": "ensuite ; alors",
+     "ex": "First eat, [then] we go.",
+     "exfr": "D'abord on mange, [ensuite] on y va.",
+     "tip": "then (alors, ensuite) ≠ than (que, dans les comparaisons)."
+    },
+    {
+     "en": "today",
+     "fr": "aujourd'hui",
+     "ex": "What are you doing [today]?",
+     "exfr": "Que fais-tu [aujourd'hui] ?",
+     "tip": "tonight = ce soir ; tomorrow = demain ; yesterday = hier."
+    },
+    {
+     "en": "already",
+     "fr": "déjà",
+     "ex": "I've [already] eaten.",
+     "exfr": "J'ai [déjà] mangé.",
+     "tip": "already = déjà fait ; ever = déjà, dans une question : Have you ever…?"
+    },
+    {
+     "en": "still",
+     "fr": "encore, toujours (ça continue)",
+     "ex": "Are you [still] at work?",
+     "exfr": "Tu es [encore] au travail ?",
+     "tip": "still = ça dure toujours ; again = une nouvelle fois."
+    },
+    {
+     "en": "yet",
+     "fr": "pas encore ; déjà (question)",
+     "ex": "I haven't finished [yet].",
+     "exfr": "Je n'ai pas [encore] fini.",
+     "tip": "not yet = pas encore. Se place en fin de phrase."
+    },
+    {
+     "en": "always",
+     "fr": "toujours (à chaque fois)",
+     "ex": "She's [always] on time.",
+     "exfr": "Elle est [toujours] à l'heure.",
+     "tip": "Se place avant le verbe : I always walk, mais après be : she is always."
+    },
+    {
+     "en": "never",
+     "fr": "jamais",
+     "ex": "I [never] drink coffee at night.",
+     "exfr": "Je ne bois [jamais] de café le soir.",
+     "tip": "Pas de « not » avec never : I never drink (pas « I don't never »)."
+    },
+    {
+     "en": "often",
+     "fr": "souvent",
+     "ex": "Do you [often] go out?",
+     "exfr": "Tu sors [souvent] ?",
+     "tip": "Le t se prononce rarement : « of-fen »."
+    },
+    {
+     "en": "soon",
+     "fr": "bientôt",
+     "ex": "See you [soon]!",
+     "exfr": "À [bientôt] !",
+     "tip": "as soon as possible (ASAP) = dès que possible."
+    }
+   ]
+  },
+  {
+   "titre": "Les petits mots qui changent tout",
+   "ic": "✨",
+   "mots": [
+    {
+     "en": "just",
+     "fr": "juste ; venir de ; seulement",
+     "ex": "I [just] arrived.",
+     "exfr": "Je [viens d']arriver.",
+     "tip": "just + passé = venir de. Just a minute = une petite minute."
+    },
+    {
+     "en": "really",
+     "fr": "vraiment",
+     "ex": "I [really] like it.",
+     "exfr": "Ça me plaît [vraiment].",
+     "tip": "Really? = Ah bon ? C'est vrai ?"
+    },
+    {
+     "en": "very",
+     "fr": "très",
+     "ex": "It's [very] cold today.",
+     "exfr": "Il fait [très] froid aujourd'hui.",
+     "tip": "very much = beaucoup : Thank you very much."
+    },
+    {
+     "en": "too",
+     "fr": "trop ; aussi",
+     "ex": "It's [too] expensive.",
+     "exfr": "C'est [trop] cher.",
+     "tip": "Me too = moi aussi. too + adjectif = trop."
+    },
+    {
+     "en": "also",
+     "fr": "aussi, également",
+     "ex": "I [also] speak Spanish.",
+     "exfr": "Je parle [aussi] espagnol.",
+     "tip": "also se met avant le verbe ; too en fin de phrase."
+    },
+    {
+     "en": "only",
+     "fr": "seulement, ne… que",
+     "ex": "I [only] have five euros.",
+     "exfr": "Je n'ai [que] cinq euros.",
+     "tip": "the only one = le seul."
+    },
+    {
+     "en": "even",
+     "fr": "même",
+     "ex": "[Even] my boss was happy.",
+     "exfr": "[Même] mon chef était content.",
+     "tip": "even if = même si."
+    },
+    {
+     "en": "maybe",
+     "fr": "peut-être",
+     "ex": "[Maybe] tomorrow.",
+     "exfr": "[Peut-être] demain.",
+     "tip": "Plus formel : perhaps."
+    },
+    {
+     "en": "actually",
+     "fr": "en fait (et pas « actuellement » !)",
+     "ex": "[Actually], I'm not hungry.",
+     "exfr": "[En fait], je n'ai pas faim.",
+     "tip": "Faux ami : actuellement = currently / at the moment."
+    },
+    {
+     "en": "about",
+     "fr": "à propos de ; environ",
+     "ex": "It takes [about] an hour.",
+     "exfr": "Ça prend [environ] une heure.",
+     "tip": "What about…? = Et… ? / Que dirais-tu de… ?"
+    }
+   ]
+  },
+  {
+   "titre": "Combien, qui, quoi",
+   "ic": "🔢",
+   "mots": [
+    {
+     "en": "some",
+     "fr": "du, de la, des ; quelques",
+     "ex": "Would you like [some] tea?",
+     "exfr": "Tu veux [du] thé ?",
+     "tip": "some dans les phrases affirmatives et les offres polies."
+    },
+    {
+     "en": "any",
+     "fr": "du, des (question, négation) ; n'importe quel",
+     "ex": "Do you have [any] questions?",
+     "exfr": "Avez-vous [des] questions ?",
+     "tip": "not any = aucun : I don't have any money."
+    },
+    {
+     "en": "all",
+     "fr": "tout, tous",
+     "ex": "[All] my friends are here.",
+     "exfr": "[Tous] mes amis sont là.",
+     "tip": "That's all = C'est tout."
+    },
+    {
+     "en": "every",
+     "fr": "chaque, tous les",
+     "ex": "I run [every] morning.",
+     "exfr": "Je cours [tous les] matins.",
+     "tip": "every day = tous les jours ; everyday (un mot) = quotidien."
+    },
+    {
+     "en": "much",
+     "fr": "beaucoup (non comptable)",
+     "ex": "I don't have [much] time.",
+     "exfr": "Je n'ai pas [beaucoup] de temps.",
+     "tip": "much pour ce qui ne se compte pas : time, money, water."
+    },
+    {
+     "en": "many",
+     "fr": "beaucoup (comptable)",
+     "ex": "There are [many] people here.",
+     "exfr": "Il y a [beaucoup] de monde ici.",
+     "tip": "many pour ce qui se compte : people, cars. À l'oral : a lot of."
+    },
+    {
+     "en": "more",
+     "fr": "plus, davantage",
+     "ex": "Can I have [more] bread?",
+     "exfr": "Je peux avoir [plus] de pain ?",
+     "tip": "more and more = de plus en plus ; no more = plus de."
+    },
+    {
+     "en": "people",
+     "fr": "les gens, des personnes",
+     "ex": "[People] here are friendly.",
+     "exfr": "Les [gens] ici sont sympas.",
+     "tip": "people est pluriel : people are (jamais « people is »)."
+    },
+    {
+     "en": "thing",
+     "fr": "chose, truc",
+     "ex": "That's a good [thing].",
+     "exfr": "C'est une bonne [chose].",
+     "tip": "The thing is… = Le truc, c'est que…"
+    },
+    {
+     "en": "something",
+     "fr": "quelque chose",
+     "ex": "I want [something] to drink.",
+     "exfr": "Je veux [quelque chose] à boire.",
+     "tip": "anything (question / négation), nothing = rien, everything = tout."
+    }
+   ]
+  },
+  {
+   "titre": "La vie quotidienne",
+   "ic": "🏠",
+   "mots": [
+    {
+     "en": "time",
+     "fr": "temps ; heure ; fois",
+     "ex": "I don't have [time].",
+     "exfr": "Je n'ai pas le [temps].",
+     "tip": "What time is it? = Quelle heure est-il ? three times = trois fois."
+    },
+    {
+     "en": "day",
+     "fr": "jour, journée",
+     "ex": "Have a nice [day]!",
+     "exfr": "Bonne [journée] !",
+     "tip": "the day after tomorrow = après-demain."
+    },
+    {
+     "en": "way",
+     "fr": "chemin ; façon",
+     "ex": "Is this the [way] to the station?",
+     "exfr": "C'est le [chemin] pour la gare ?",
+     "tip": "by the way = au fait ; No way! = Pas question ! / Sans blague !"
+    },
+    {
+     "en": "home",
+     "fr": "la maison, chez soi",
+     "ex": "I'm going [home].",
+     "exfr": "Je rentre [à la maison].",
+     "tip": "at home = à la maison ; go home sans « to »."
+    },
+    {
+     "en": "money",
+     "fr": "argent",
+     "ex": "I need to save [money].",
+     "exfr": "Je dois économiser de l'[argent].",
+     "tip": "money ne prend pas de s et ne se compte pas : much money."
+    },
+    {
+     "en": "job",
+     "fr": "travail, emploi",
+     "ex": "I like my [job].",
+     "exfr": "J'aime mon [boulot].",
+     "tip": "job = un emploi précis ; work = le travail en général (non comptable)."
+    },
+    {
+     "en": "place",
+     "fr": "endroit, lieu ; chez (quelqu'un)",
+     "ex": "Let's meet at my [place].",
+     "exfr": "Retrouvons-nous [chez moi].",
+     "tip": "at my place = chez moi (très courant)."
+    },
+    {
+     "en": "problem",
+     "fr": "problème",
+     "ex": "No [problem]!",
+     "exfr": "Pas de [problème] !",
+     "tip": "Réponse fréquente à « Thank you » : No problem."
+    },
+    {
+     "en": "friend",
+     "fr": "ami, amie",
+     "ex": "She's my best [friend].",
+     "exfr": "C'est ma meilleure [amie].",
+     "tip": "Le ie se prononce « è » : « frènd »."
+    },
+    {
+     "en": "lot",
+     "fr": "beaucoup (a lot / a lot of)",
+     "ex": "Thanks a [lot]!",
+     "exfr": "Merci [beaucoup] !",
+     "tip": "a lot of + nom = beaucoup de : a lot of work."
+    }
+   ]
+  },
+  {
+   "titre": "Pour décrire",
+   "ic": "🎨",
+   "mots": [
+    {
+     "en": "good",
+     "fr": "bon, bien (adjectif)",
+     "ex": "This pizza is really [good].",
+     "exfr": "Cette pizza est vraiment [bonne].",
+     "tip": "good = adjectif ; well = adverbe : I'm good / I sing well."
+    },
+    {
+     "en": "bad",
+     "fr": "mauvais",
+     "ex": "That's not [bad]!",
+     "exfr": "Pas [mal] !",
+     "tip": "Too bad = Dommage."
+    },
+    {
+     "en": "new",
+     "fr": "nouveau, neuf",
+     "ex": "I bought a [new] phone.",
+     "exfr": "J'ai acheté un [nouveau] téléphone.",
+     "tip": "What's new? = Quoi de neuf ?"
+    },
+    {
+     "en": "old",
+     "fr": "vieux, âgé ; ancien",
+     "ex": "How [old] are you?",
+     "exfr": "Quel [âge] as-tu ?",
+     "tip": "How old…? = Quel âge… ? (mot à mot « combien vieux »)."
+    },
+    {
+     "en": "right",
+     "fr": "juste, correct ; droite",
+     "ex": "You're [right].",
+     "exfr": "Tu as [raison].",
+     "tip": "be right = avoir raison ; turn right = tourner à droite."
+    },
+    {
+     "en": "wrong",
+     "fr": "faux ; qui ne va pas",
+     "ex": "What's [wrong]?",
+     "exfr": "Qu'est-ce qui [ne va pas] ?",
+     "tip": "be wrong = avoir tort."
+    },
+    {
+     "en": "sure",
+     "fr": "sûr ; bien sûr",
+     "ex": "Are you [sure]?",
+     "exfr": "Tu es [sûr] ?",
+     "tip": "Sure! = Bien sûr ! / Pas de souci."
+    },
+    {
+     "en": "easy",
+     "fr": "facile",
+     "ex": "It's [easy] to use.",
+     "exfr": "C'est [facile] à utiliser.",
+     "tip": "Take it easy = Relax, ne t'en fais pas."
+    },
+    {
+     "en": "hard",
+     "fr": "difficile ; dur",
+     "ex": "This exercise is [hard].",
+     "exfr": "Cet exercice est [difficile].",
+     "tip": "work hard = travailler dur (hard aussi adverbe)."
+    },
+    {
+     "en": "ready",
+     "fr": "prêt",
+     "ex": "Are you [ready]?",
+     "exfr": "Tu es [prêt] ?",
+     "tip": "get ready = se préparer."
+    }
+   ]
+  },
+  {
+   "titre": "Les petits mots de lieu et de direction",
+   "ic": "🧭",
+   "mots": [
+    {
+     "en": "in",
+     "fr": "dans, en ; dans (durée)",
+     "ex": "I'll be there [in] five minutes.",
+     "exfr": "J'y serai [dans] cinq minutes.",
+     "tip": "in + mois, année, ville : in May, in 2027, in Paris."
+    },
+    {
+     "en": "on",
+     "fr": "sur ; le (jour)",
+     "ex": "See you [on] Monday.",
+     "exfr": "À [lundi].",
+     "tip": "on + jour : on Monday ; on the bus = dans le bus."
+    },
+    {
+     "en": "at",
+     "fr": "à (lieu précis, heure)",
+     "ex": "Meet me [at] the station [at] six.",
+     "exfr": "Retrouve-moi [à] la gare [à] six heures.",
+     "tip": "at + heure : at 6 ; at home, at work."
+    },
+    {
+     "en": "to",
+     "fr": "à, vers ; pour (+ verbe)",
+     "ex": "I'm going [to] London.",
+     "exfr": "Je vais [à] Londres.",
+     "tip": "to + verbe = pour : I came to help."
+    },
+    {
+     "en": "for",
+     "fr": "pour ; depuis (durée)",
+     "ex": "I've lived here [for] two years.",
+     "exfr": "J'habite ici [depuis] deux ans.",
+     "tip": "for + durée = depuis (two years) ; since + point de départ (since 2020)."
+    },
+    {
+     "en": "with",
+     "fr": "avec",
+     "ex": "Do you want to come [with] me?",
+     "exfr": "Tu veux venir [avec] moi ?",
+     "tip": "th final : langue entre les dents."
+    },
+    {
+     "en": "from",
+     "fr": "de (provenance)",
+     "ex": "Where are you [from]?",
+     "exfr": "Tu viens [d']où ?",
+     "tip": "I'm from France = Je viens de France."
+    },
+    {
+     "en": "by",
+     "fr": "par ; en (transport) ; avant (délai)",
+     "ex": "I'll finish it [by] Friday.",
+     "exfr": "Je le finirai [d'ici] vendredi.",
+     "tip": "by car, by train = en voiture, en train."
+    },
+    {
+     "en": "out",
+     "fr": "dehors ; sortir",
+     "ex": "Let's go [out] tonight.",
+     "exfr": "[Sortons] ce soir.",
+     "tip": "go out = sortir ; find out = découvrir."
+    },
+    {
+     "en": "up",
+     "fr": "en haut ; complètement",
+     "ex": "I get [up] at seven.",
+     "exfr": "Je me [lève] à sept heures.",
+     "tip": "get up = se lever ; What's up? = Quoi de neuf ?"
+    }
+   ]
+  }
+ ]
+}
