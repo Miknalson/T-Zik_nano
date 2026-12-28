@@ -1,0 +1,55 @@
+titre: 12 Years a Slave
+auteur: Solomon Northup (1853)
+jour: 7
+min: 12
+type: original
+niveau: B2-C1 (récit de 1853)
+intro: Solomon Northup, homme libre de New York, a été enlevé en 1841 et vendu comme esclave en Louisiane pendant douze ans. Libéré en 1853, il raconte sa vie. Voici le vrai début de son récit.
+source: Texte original : Solomon Northup, Twelve Years a Slave, chapitre 1 (domaine public, Project Gutenberg n° 45631). Traduction et notes : Speak Up.
+---
+##
+EN: Having been born a freeman, and for more than thirty years enjoyed the blessings of liberty in a free State--
+FR: Étant né homme libre, et ayant joui pendant plus de trente ans des bienfaits de la liberté dans un État libre,
+G: Having been born = Étant né ; freeman = homme libre ; for more than thirty years = pendant plus de trente ans ; enjoyed = joui ; blessings = bienfaits ; liberty = liberté ; free State = État libre
+EN: and having at the end of that time been kidnapped and sold into Slavery,
+FR: puis ayant, au bout de ce temps, été enlevé et vendu comme esclave,
+G: at the end of that time = au bout de ce temps ; kidnapped = enlevé ; sold into Slavery = vendu comme esclave
+EN: where I remained, until happily rescued in the month of January, 1853, after a bondage of twelve years--
+FR: condition dans laquelle je suis resté jusqu’à ce que je sois heureusement délivré au mois de janvier 1853, après douze ans de servitude,
+G: remained = je suis resté ; until = jusqu’à ce que ; happily = heureusement ; rescued = délivré ; month of January = mois de janvier ; bondage = servitude
+EN: it has been suggested that an account of my life and fortunes would not be uninteresting to the public.
+FR: on m’a suggéré que le récit de ma vie et de mes aventures ne serait pas sans intérêt pour le public.
+G: it has been suggested = on m’a suggéré ; account = récit ; fortunes = aventures ; would not be uninteresting = ne serait pas sans intérêt ; public = public
+##
+EN: Since my return to liberty, I have not failed to perceive the increasing interest throughout the Northern States, in regard to the subject of Slavery.
+FR: Depuis mon retour à la liberté, je n’ai pas manqué de remarquer l’intérêt croissant, dans tous les États du Nord, pour la question de l’esclavage.
+G: Since = Depuis ; return = retour ; have not failed to = je n’ai pas manqué de ; perceive = remarquer ; increasing = croissant ; throughout = dans tous ; Northern States = États du Nord ; in regard to = pour ; subject = question
+EN: Works of fiction, professing to portray its features in their more pleasing as well as more repugnant aspects,
+FR: Des romans, prétendant en montrer les traits sous leurs aspects les plus plaisants comme les plus répugnants,
+G: Works of fiction = Des romans ; professing to = prétendant ; portray = montrer ; features = traits ; pleasing = plaisants ; as well as = comme ; repugnant = répugnants ; aspects = aspects
+EN: have been circulated to an extent unprecedented, and, as I understand, have created a fruitful topic of comment and discussion.
+FR: ont circulé dans des proportions sans précédent et, si je comprends bien, ont fourni un riche sujet de commentaires et de discussions.
+G: have been circulated = ont circulé ; to an extent = dans des proportions ; unprecedented = sans précédent ; as I understand = si je comprends bien ; created = fourni ; fruitful = riche ; topic = sujet
+##
+EN: I can speak of Slavery only so far as it came under my own observation--only so far as I have known and experienced it in my own person.
+FR: Je ne peux parler de l’esclavage que dans la mesure où je l’ai observé moi-même, dans la mesure où je l’ai connu et vécu dans ma propre chair.
+G: only so far as = que dans la mesure où ; came under my own observation = je l’ai observé moi-même ; experienced = vécu ; in my own person = dans ma propre chair
+EN: My object is, to give a candid and truthful statement of facts:
+FR: Mon but est de donner un exposé franc et fidèle des faits :
+G: object = but ; candid = franc ; truthful = fidèle ; statement = exposé ; facts = faits
+EN: to repeat the story of my life, without exaggeration,
+FR: raconter à nouveau l’histoire de ma vie, sans exagération,
+G: repeat = raconter à nouveau ; story = l’histoire ; without exaggeration = sans exagération
+EN: leaving it for others to determine, whether even the pages of fiction present a picture of more cruel wrong or a severer bondage.
+FR: en laissant aux autres le soin de juger si même les pages des romans présentent le tableau d’une injustice plus cruelle ou d’une servitude plus dure.
+G: leaving it for others to determine = en laissant aux autres le soin de juger ; whether = si ; even = même ; picture = tableau ; cruel = cruelle ; wrong = injustice ; severer = plus dure
+##
+EN: As far back as I have been able to ascertain, my ancestors on the paternal side were slaves in Rhode Island.
+FR: Aussi loin que j’ai pu le vérifier, mes ancêtres du côté de mon père étaient esclaves dans le Rhode Island.
+G: As far back as = Aussi loin que ; ascertain = vérifier ; ancestors = ancêtres ; paternal side = côté de mon père ; slaves = esclaves
+EN: They belonged to a family by the name of Northup, one of whom, removing to the State of New-York, settled at Hoosic, in Rensselaer county.
+FR: Ils appartenaient à une famille du nom de Northup, dont l’un des membres, partant pour l’État de New York, s’installa à Hoosic, dans le comté de Rensselaer.
+G: belonged to = appartenaient à ; by the name of = du nom de ; one of whom = dont l’un des membres ; removing to = partant pour ; settled = s’installa ; county = comté
+EN: He brought with him Mintus Northup, my father.
+FR: Il emmena avec lui Mintus Northup, mon père.
+G: brought with him = emmena avec lui ; father = père

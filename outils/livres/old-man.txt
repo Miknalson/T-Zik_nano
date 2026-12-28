@@ -1,0 +1,93 @@
+titre: The Old Man and the Sea
+auteur: Ernest Hemingway (1952)
+jour: 1
+min: 10
+type: resume
+niveau: A2
+intro: Un vieux pêcheur cubain n’a rien pris depuis 84 jours. Il part seul en mer et attrape un poisson gigantesque. Le texte d’Hemingway est encore protégé : voici l’histoire racontée en anglais simple.
+source: Histoire racontée en anglais simple pour Speak Up, d’après le roman d’Ernest Hemingway (texte original encore protégé par le droit d’auteur).
+---
+##
+EN: Santiago is an old fisherman in a small village in Cuba.
+FR: Santiago est un vieux pêcheur dans un petit village de Cuba.
+G: old = vieux ; fisherman = pêcheur ; small = petit ; village = village
+EN: He is very poor, and he lives alone in a little hut near the sea.
+FR: Il est très pauvre et il vit seul dans une petite cabane près de la mer.
+G: poor = pauvre ; lives = vit ; alone = seul ; hut = cabane ; near = près de ; sea = mer
+EN: For eighty-four days, he has not caught a single fish.
+FR: Depuis quatre-vingt-quatre jours, il n’a pas pris un seul poisson.
+G: For eighty-four days = Depuis quatre-vingt-quatre jours ; caught = pris ; single = seul ; fish = poisson
+EN: The other fishermen think he is unlucky, and some of them laugh at him.
+FR: Les autres pêcheurs pensent qu’il n’a pas de chance, et certains se moquent de lui.
+G: think = pensent ; unlucky = n’a pas de chance ; laugh at = se moquent de
+##
+EN: Only one person still believes in him: a young boy called Manolin.
+FR: Une seule personne croit encore en lui : un jeune garçon qui s’appelle Manolin.
+G: Only one person = Une seule personne ; still = encore ; believes in = croit encore en ; young = jeune ; boy = garçon ; called = qui s’appelle
+EN: When the boy was small, the old man taught him how to fish.
+FR: Quand le garçon était petit, le vieil homme lui a appris à pêcher.
+G: taught = a appris ; how to fish = à pêcher
+EN: Now the boy's parents want him to work on a luckier boat.
+FR: Maintenant, les parents du garçon veulent qu’il travaille sur un bateau qui a plus de chance.
+G: parents = parents ; want him to work = veulent qu’il travaille ; luckier = qui a plus de chance ; boat = bateau
+EN: But every evening, he comes to help Santiago, and he brings him food and coffee.
+FR: Mais chaque soir, il vient aider Santiago, et il lui apporte à manger et du café.
+G: every evening = chaque soir ; help = aider ; brings = apporte ; food = à manger
+##
+EN: On the eighty-fifth day, Santiago goes out very early, before the sun comes up.
+FR: Le quatre-vingt-cinquième jour, Santiago sort très tôt, avant le lever du soleil.
+G: goes out = sort ; early = tôt ; before = avant ; the sun comes up = le lever du soleil
+EN: He rows his small boat far from the coast, much farther than the other fishermen.
+FR: Il rame avec son petit bateau loin de la côte, beaucoup plus loin que les autres pêcheurs.
+G: rows = rame ; far from = loin de ; coast = côte ; much farther = beaucoup plus loin
+EN: Around noon, something very big takes his bait, deep under the water.
+FR: Vers midi, quelque chose de très gros mord à son appât, tout au fond, sous l’eau.
+G: Around noon = Vers midi ; something = quelque chose ; big = gros ; takes his bait = mord à son appât ; deep = tout au fond ; under = sous
+EN: It is a giant marlin, longer than his boat.
+FR: C’est un marlin géant, plus long que son bateau.
+G: giant = géant ; longer than = plus long que
+##
+EN: The fish is too strong to pull up, so it pulls the boat out to sea.
+FR: Le poisson est trop fort pour être remonté, alors il tire le bateau vers le large.
+G: too strong = trop fort ; pull up = être remonté ; pulls = tire ; out to sea = vers le large
+EN: For two days and two nights, the old man holds the line in his hands.
+FR: Pendant deux jours et deux nuits, le vieil homme tient la ligne dans ses mains.
+G: For two days = Pendant deux jours ; holds = tient ; line = ligne ; hands = mains
+EN: His back hurts, his hands are cut, and he is hungry and tired.
+FR: Il a mal au dos, ses mains sont coupées, et il a faim et il est fatigué.
+G: back hurts = a mal au dos ; cut = coupées ; hungry = a faim ; tired = fatigué
+EN: He talks to the fish, and he talks to himself.
+FR: Il parle au poisson, et il se parle à lui-même.
+G: talks to = parle au ; talks to himself = se parle à lui-même
+EN: "I love you and I respect you," he says to the fish, "but I will kill you."
+FR: « Je t’aime et je te respecte, dit-il au poisson, mais je vais te tuer. »
+G: respect = respecte ; will kill = vais te tuer
+##
+EN: On the third day, the marlin finally comes to the surface, and Santiago kills it.
+FR: Le troisième jour, le marlin remonte enfin à la surface, et Santiago le tue.
+G: third = troisième ; finally = enfin ; comes to the surface = remonte enfin à la surface ; kills = tue
+EN: He ties it to the side of his boat and starts the long journey home.
+FR: Il l’attache sur le côté de son bateau et commence le long voyage du retour.
+G: ties = attache ; side = côté ; starts = commence ; journey home = voyage du retour
+EN: But the blood in the water brings the sharks.
+FR: Mais le sang dans l’eau attire les requins.
+G: blood = sang ; brings = attire ; sharks = requins
+EN: He fights them with his knife and his oars, but there are too many.
+FR: Il les combat avec son couteau et ses rames, mais ils sont trop nombreux.
+G: fights = combat ; knife = couteau ; oars = rames ; too many = trop nombreux
+##
+EN: When he arrives in the village at night, only the skeleton of the great fish is left.
+FR: Quand il arrive au village la nuit, il ne reste que le squelette du grand poisson.
+G: arrives = arrive ; at night = la nuit ; skeleton = squelette ; great = grand ; is left = il ne reste que
+EN: He walks slowly to his hut, falls on his bed and sleeps.
+FR: Il marche lentement jusqu’à sa cabane, tombe sur son lit et dort.
+G: slowly = lentement ; falls = tombe ; bed = lit ; sleeps = dort
+EN: In the morning, the fishermen see the huge skeleton and they are amazed.
+FR: Le matin, les pêcheurs voient l’énorme squelette et ils sont stupéfaits.
+G: In the morning = Le matin ; huge = énorme ; amazed = stupéfaits
+EN: Manolin cries when he sees his friend's hands, and he decides to fish with him again.
+FR: Manolin pleure quand il voit les mains de son ami, et il décide de pêcher de nouveau avec lui.
+G: cries = pleure ; friend's hands = les mains de son ami ; decides = décide ; again = de nouveau
+EN: The old man has lost the fish, but he has not lost his courage.
+FR: Le vieil homme a perdu le poisson, mais il n’a pas perdu son courage.
+G: has lost = a perdu ; courage = courage

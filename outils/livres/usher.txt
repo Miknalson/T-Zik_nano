@@ -1,0 +1,69 @@
+titre: The Fall of the House of Usher
+auteur: Edgar Allan Poe (1839)
+jour: 3
+min: 15
+type: original
+niveau: C1 (Poe, très littéraire)
+intro: Un homme arrive à cheval devant le manoir sombre de son ami d’enfance, Roderick Usher, qui l’a appelé à l’aide. Poe écrit de très longues phrases : elles sont coupées en morceaux, et chaque morceau a sa traduction. Extraits du tout début de la nouvelle.
+source: Texte original : Edgar Allan Poe, The Fall of the House of Usher, début (domaine public, Project Gutenberg n° 932). Deux passages sont omis. Traduction et notes : Speak Up.
+---
+##
+EN: During the whole of a dull, dark, and soundless day in the autumn of the year,
+FR: Pendant toute une journée terne, sombre et silencieuse, à l’automne,
+G: During the whole of = Pendant toute ; dull = terne ; dark = sombre ; soundless = silencieuse ; autumn = automne
+EN: when the clouds hung oppressively low in the heavens,
+FR: quand les nuages pesaient, lourds et bas, dans le ciel,
+G: clouds = nuages ; hung = pesaient ; oppressively = lourds ; low = bas ; heavens = ciel
+EN: I had been passing alone, on horseback, through a singularly dreary tract of country;
+FR: j’avais traversé seul, à cheval, une étendue de campagne singulièrement lugubre ;
+G: had been passing = j’avais traversé ; alone = seul ; on horseback = à cheval ; singularly = singulièrement ; dreary = lugubre ; tract of country = étendue de campagne
+EN: and at length found myself, as the shades of the evening drew on, within view of the melancholy House of Usher.
+FR: et je me suis enfin trouvé, tandis que tombaient les ombres du soir, en vue de la mélancolique maison Usher.
+G: at length = enfin ; found myself = je me suis enfin trouvé ; shades = ombres ; drew on = tombaient ; within view of = en vue de ; melancholy = mélancolique ; House = maison
+EN: I know not how it was--but, with the first glimpse of the building, a sense of insufferable gloom pervaded my spirit.
+FR: Je ne sais comment cela se fit, mais au premier coup d’œil sur le bâtiment, un sentiment d’insupportable tristesse envahit mon âme.
+G: I know not = Je ne sais ; first glimpse = premier coup d’œil ; building = bâtiment ; sense = sentiment ; insufferable = insupportable ; gloom = tristesse ; pervaded = envahit ; spirit = âme
+EN: I say insufferable; for the feeling was unrelieved by any of that half-pleasureable, because poetic, sentiment,
+FR: Je dis insupportable, car ce sentiment n’était adouci par rien de cette émotion à moitié agréable, parce que poétique,
+G: for = car ; feeling = sentiment ; unrelieved = n’était adouci par rien ; half-pleasureable = à moitié agréable ; poetic = poétique ; sentiment = émotion
+EN: with which the mind usually receives even the sternest natural images of the desolate or terrible.
+FR: avec laquelle l’esprit accueille d’habitude même les images naturelles les plus dures de la désolation ou de l’horreur.
+G: mind = l’esprit ; usually = d’habitude ; receives = accueille ; sternest = les plus dures ; desolate = désolation ; terrible = horreur
+##
+EN: I looked upon the scene before me--upon the mere house, and the simple landscape features of the domain--
+FR: Je regardais la scène devant moi : la simple maison, les simples traits du paysage du domaine,
+G: looked upon = regardais ; scene = scène ; before me = devant moi ; mere = simple ; landscape features = traits du paysage ; domain = domaine
+EN: upon the bleak walls--upon the vacant eye-like windows--upon a few rank sedges--and upon a few white trunks of decayed trees--
+FR: les murs mornes, les fenêtres vides semblables à des yeux, quelques touffes de joncs trop poussées, et quelques troncs blancs d’arbres pourris,
+G: bleak = mornes ; walls = murs ; vacant = vides ; eye-like = semblables à des yeux ; rank = trop poussées ; sedges = joncs ; trunks = troncs ; decayed = pourris
+EN: with an utter depression of soul which I can compare to no earthly sensation more properly than to the after-dream of the reveller upon opium--
+FR: avec un abattement total de l’âme que je ne peux comparer à aucune sensation terrestre mieux qu’au réveil du fumeur d’opium,
+G: utter = total ; depression = abattement ; soul = âme ; compare = comparer ; earthly = terrestre ; more properly = mieux ; after-dream = réveil ; reveller upon opium = fumeur d’opium
+EN: the bitter lapse into everyday life--the hideous dropping off of the veil.
+FR: l’amère retombée dans la vie de tous les jours, l’affreuse chute du voile.
+G: bitter = amère ; lapse into = retombée dans ; everyday life = vie de tous les jours ; hideous = affreuse ; dropping off = chute ; veil = voile
+EN: What was it--I paused to think--what was it that so unnerved me in the contemplation of the House of Usher?
+FR: Qu’était-ce donc (je me suis arrêté pour réfléchir), qu’est-ce qui me troublait tant en contemplant la maison Usher ?
+G: paused to think = je me suis arrêté pour réfléchir ; unnerved = troublait ; contemplation = en contemplant
+EN: It was a mystery all insoluble.
+FR: C’était un mystère tout à fait insoluble.
+G: mystery = mystère ; all insoluble = tout à fait insoluble
+##
+EN: Nevertheless, in this mansion of gloom I now proposed to myself a sojourn of some weeks.
+FR: Pourtant, dans ce manoir de la tristesse, j’avais maintenant l’intention de séjourner quelques semaines.
+G: Nevertheless = Pourtant ; mansion = manoir ; gloom = tristesse ; proposed to myself = j’avais maintenant l’intention ; sojourn = séjourner ; some weeks = quelques semaines
+EN: Its proprietor, Roderick Usher, had been one of my boon companions in boyhood;
+FR: Son propriétaire, Roderick Usher, avait été l’un de mes joyeux compagnons d’enfance ;
+G: proprietor = propriétaire ; boon companions = joyeux compagnons ; boyhood = enfance
+EN: but many years had elapsed since our last meeting.
+FR: mais bien des années s’étaient écoulées depuis notre dernière rencontre.
+G: many years = bien des années ; had elapsed = s’étaient écoulées ; since = depuis ; last meeting = dernière rencontre
+EN: A letter, however, had lately reached me in a distant part of the country--a letter from him--
+FR: Une lettre, cependant, m’était parvenue récemment dans une région lointaine du pays, une lettre de lui,
+G: however = cependant ; lately = récemment ; reached me = m’était parvenue ; distant = lointaine ; part of the country = région
+EN: which, in its wildly importunate nature, had admitted of no other than a personal reply.
+FR: qui, par son ton terriblement pressant, n’admettait pas d’autre réponse qu’une visite en personne.
+G: wildly = terriblement ; importunate = pressant ; nature = ton ; had admitted of no other than = n’admettait pas d’autre réponse qu’ ; personal reply = une visite en personne
+EN: The MS gave evidence of nervous agitation.
+FR: Le manuscrit montrait une agitation nerveuse.
+G: MS = manuscrit ; gave evidence of = montrait ; nervous agitation = agitation nerveuse

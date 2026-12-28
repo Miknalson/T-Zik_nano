@@ -1,0 +1,71 @@
+titre: Tender Is the Night
+auteur: F. Scott Fitzgerald (1934)
+jour: 13
+min: 12
+type: resume
+niveau: A2-B1
+intro: Sur la Côte d’Azur, dans les années 1920, une jeune actrice tombe amoureuse d’un couple d’Américains brillants, Dick et Nicole Diver. Derrière la fête, il y a un secret. Le roman est encore protégé aux États-Unis : voici l’histoire racontée en anglais simple.
+source: Histoire racontée en anglais simple pour Speak Up, d’après le roman de F. Scott Fitzgerald (texte original encore protégé aux États-Unis, où l’appli est hébergée).
+---
+##
+EN: It is the summer of 1925, on the French Riviera, near Cannes.
+FR: C’est l’été 1925, sur la Côte d’Azur, près de Cannes.
+G: summer = l’été ; French Riviera = Côte d’Azur ; near = près de
+EN: A young American actress, Rosemary Hoyt, arrives at a quiet hotel by the sea with her mother.
+FR: Une jeune actrice américaine, Rosemary Hoyt, arrive avec sa mère dans un hôtel tranquille au bord de la mer.
+G: actress = actrice ; arrives = arrive ; quiet = tranquille ; by the sea = au bord de la mer
+EN: She is only eighteen, and she has just become famous for a film.
+FR: Elle n’a que dix-huit ans, et elle vient de devenir célèbre grâce à un film.
+G: is only eighteen = n’a que dix-huit ans ; has just become = vient de devenir ; famous = célèbre ; for a film = grâce à un film
+##
+EN: On the beach, she meets a group of rich and elegant Americans.
+FR: Sur la plage, elle rencontre un groupe d’Américains riches et élégants.
+G: beach = plage ; meets = rencontre ; rich = riches ; elegant = élégants
+EN: At the centre of the group are Dick Diver, a charming doctor, and his beautiful wife, Nicole.
+FR: Au centre du groupe, il y a Dick Diver, un médecin charmant, et sa belle épouse, Nicole.
+G: At the centre of = Au centre du ; charming = charmant ; doctor = médecin ; wife = épouse
+EN: Their life looks perfect: parties, music, swimming, dinners under the stars.
+FR: Leur vie a l’air parfaite : des fêtes, de la musique, des baignades, des dîners sous les étoiles.
+G: looks perfect = a l’air parfaite ; parties = fêtes ; swimming = baignades ; dinners = dîners ; under the stars = sous les étoiles
+EN: Rosemary falls in love with Dick at once.
+FR: Rosemary tombe tout de suite amoureuse de Dick.
+G: falls in love with = tombe tout de suite amoureuse de ; at once = tout de suite
+##
+EN: But the Divers have a secret.
+FR: Mais les Diver ont un secret.
+G: secret = secret
+EN: Years before, in Switzerland, Nicole was a young patient in a clinic.
+FR: Des années plus tôt, en Suisse, Nicole était une jeune patiente dans une clinique.
+G: Years before = Des années plus tôt ; Switzerland = Suisse ; patient = patiente ; clinic = clinique
+EN: She was very ill after a terrible event in her childhood.
+FR: Elle était très malade après un événement terrible de son enfance.
+G: ill = malade ; event = événement ; childhood = enfance
+EN: Dick was her doctor. He helped her, and then he married her.
+FR: Dick était son médecin. Il l’a aidée, puis il l’a épousée.
+G: helped her = l’a aidée ; married her = l’a épousée
+EN: Since then, he has taken care of her every day, like a husband and like a doctor.
+FR: Depuis, il prend soin d’elle chaque jour, comme un mari et comme un médecin.
+G: Since then = Depuis ; has taken care of = prend soin d’ ; every day = chaque jour ; husband = mari
+##
+EN: Slowly, this double role makes Dick tired and unhappy.
+FR: Peu à peu, ce double rôle rend Dick fatigué et malheureux.
+G: Slowly = Peu à peu ; double role = double rôle ; makes = rend ; tired = fatigué ; unhappy = malheureux
+EN: He drinks too much, he loses his friends, and he stops working.
+FR: Il boit trop, il perd ses amis et il arrête de travailler.
+G: drinks too much = boit trop ; loses = perd ; stops working = arrête de travailler
+EN: At the same time, Nicole becomes stronger and more independent.
+FR: En même temps, Nicole devient plus forte et plus indépendante.
+G: At the same time = En même temps ; becomes = devient ; stronger = plus forte ; independent = indépendante
+EN: In the end, she does not need him any more, and she leaves him for another man.
+FR: À la fin, elle n’a plus besoin de lui, et elle le quitte pour un autre homme.
+G: In the end = À la fin ; does not need him any more = n’a plus besoin de lui ; leaves him = le quitte ; another = un autre
+##
+EN: Dick goes back to America alone.
+FR: Dick repart seul en Amérique.
+G: goes back = repart ; alone = seul
+EN: He works as a doctor in small towns, and slowly people forget him.
+FR: Il travaille comme médecin dans des petites villes, et peu à peu les gens l’oublient.
+G: works as = travaille comme ; small towns = petites villes ; slowly = peu à peu ; forget him = l’oublient
+EN: The book is about love, money and the price of saving someone else.
+FR: Le livre parle d’amour, d’argent et du prix à payer pour sauver quelqu’un d’autre.
+G: is about = parle d’ ; price = prix à payer ; saving = sauver ; someone else = quelqu’un d’autre

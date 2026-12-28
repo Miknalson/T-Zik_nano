@@ -1,0 +1,74 @@
+titre: Wuthering Heights
+auteur: Emily Brontë (1847)
+jour: 9
+min: 14
+type: original
+niveau: B2-C1 (texte de 1847)
+intro: En 1801, Mr Lockwood loue un manoir isolé dans la lande du Yorkshire. Il rend visite à son propriétaire, l’étrange et glacial Mr Heathcliff. Vrai début du roman, écrit comme un journal intime.
+source: Texte original : Emily Brontë, Wuthering Heights, chapitre 1 (domaine public, Project Gutenberg n° 768). Traduction et notes : Speak Up.
+---
+##
+EN: 1801.--I have just returned from a visit to my landlord--the solitary neighbour that I shall be troubled with.
+FR: 1801. Je viens de rentrer d’une visite à mon propriétaire, le seul voisin qui risque de me déranger.
+G: have just returned = Je viens de rentrer ; visit = visite ; landlord = propriétaire ; solitary = seul ; neighbour = voisin ; I shall be troubled with = qui risque de me déranger
+EN: This is certainly a beautiful country!
+FR: C’est assurément une belle région !
+G: certainly = assurément ; beautiful = belle ; country = région
+EN: In all England, I do not believe that I could have fixed on a situation so completely removed from the stir of society.
+FR: Dans toute l’Angleterre, je ne crois pas que j’aurais pu choisir un endroit aussi complètement à l’écart de l’agitation du monde.
+G: In all England = Dans toute l’Angleterre ; believe = crois ; could have fixed on = j’aurais pu choisir ; situation = endroit ; completely = complètement ; removed from = à l’écart de ; stir = agitation ; society = monde
+EN: A perfect misanthropist's heaven:
+FR: Un paradis parfait pour misanthrope :
+G: perfect = parfait ; misanthropist = misanthrope ; heaven = paradis
+EN: and Mr. Heathcliff and I are such a suitable pair to divide the desolation between us.
+FR: et Mr Heathcliff et moi formons un couple si bien assorti pour nous partager cette solitude.
+G: suitable pair = couple si bien assorti ; divide = partager ; desolation = solitude ; between us = nous
+EN: A capital fellow!
+FR: Un type formidable !
+G: capital = formidable ; fellow = type
+EN: He little imagined how my heart warmed towards him when I beheld his black eyes withdraw so suspiciously under their brows, as I rode up,
+FR: Il était loin d’imaginer combien mon cœur s’est réchauffé pour lui quand j’ai vu ses yeux noirs se retirer si soupçonneusement sous ses sourcils, alors que j’arrivais à cheval,
+G: little imagined = était loin d’imaginer ; warmed towards him = s’est réchauffé pour lui ; beheld = j’ai vu ; withdraw = se retirer ; suspiciously = soupçonneusement ; brows = sourcils ; rode up = j’arrivais à cheval
+EN: and when his fingers sheltered themselves, with a jealous resolution, still further in his waistcoat, as I announced my name.
+FR: et quand ses doigts se sont abrités, avec une obstination jalouse, encore plus loin dans son gilet, au moment où j’ai annoncé mon nom.
+G: fingers = doigts ; sheltered themselves = se sont abrités ; jealous = jalouse ; resolution = obstination ; still further = encore plus loin ; waistcoat = gilet ; announced = j’ai annoncé
+##
+EN: 'Mr. Heathcliff?' I said.
+FR: « Mr Heathcliff ? » ai-je dit.
+##
+EN: A nod was the answer.
+FR: Un signe de tête fut la réponse.
+G: nod = signe de tête ; answer = réponse
+##
+EN: 'Mr. Lockwood, your new tenant, sir.
+FR: « Mr Lockwood, votre nouveau locataire, monsieur.
+G: tenant = locataire ; sir = monsieur
+EN: I do myself the honour of calling as soon as possible after my arrival,
+FR: Je me fais l’honneur de vous rendre visite dès que possible après mon arrivée,
+G: I do myself the honour = Je me fais l’honneur ; calling = vous rendre visite ; as soon as possible = dès que possible ; arrival = arrivée
+EN: to express the hope that I have not inconvenienced you by my perseverance in soliciting the occupation of Thrushcross Grange:
+FR: pour vous dire que j’espère ne pas vous avoir dérangé en insistant pour louer Thrushcross Grange :
+G: to express the hope = pour vous dire que j’espère ; inconvenienced = dérangé ; perseverance in soliciting = en insistant ; occupation = louer
+EN: I heard yesterday you had had some thoughts--'
+FR: j’ai entendu dire hier que vous aviez songé à… »
+G: I heard yesterday = j’ai entendu dire hier ; had had some thoughts = vous aviez songé à
+##
+EN: 'Thrushcross Grange is my own, sir,' he interrupted, wincing.
+FR: « Thrushcross Grange m’appartient, monsieur », m’a-t-il interrompu avec une grimace.
+G: is my own = m’appartient ; interrupted = interrompu ; wincing = avec une grimace
+EN: 'I should not allow any one to inconvenience me, if I could hinder it--walk in!'
+FR: « Je ne laisserais personne me déranger si je pouvais l’empêcher. Entrez ! »
+G: should not allow = ne laisserais ; any one = personne ; hinder = l’empêcher ; walk in = Entrez
+##
+EN: The 'walk in' was uttered with closed teeth, and expressed the sentiment, 'Go to the Deuce:'
+FR: Ce « entrez » fut prononcé les dents serrées et voulait dire : « Allez au diable » ;
+G: was uttered = fut prononcé ; closed teeth = les dents serrées ; expressed = voulait dire ; Go to the Deuce = Allez au diable
+EN: even the gate over which he leant manifested no sympathising movement to the words;
+FR: même la barrière sur laquelle il s’appuyait ne fit aucun mouvement pour suivre ces paroles ;
+G: gate = barrière ; leant = s’appuyait ; manifested = fit ; sympathising = pour suivre ; words = paroles
+EN: and I think that circumstance determined me to accept the invitation:
+FR: et je crois que c’est ce détail qui m’a décidé à accepter l’invitation :
+G: circumstance = détail ; determined me = m’a décidé ; accept = accepter
+EN: I felt interested in a man who seemed more exaggeratedly reserved than myself.
+FR: je me suis intéressé à un homme qui semblait encore plus exagérément réservé que moi.
+G: felt interested in = je me suis intéressé à ; seemed = semblait ; exaggeratedly = exagérément ; reserved = réservé ; than myself = que moi

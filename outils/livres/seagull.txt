@@ -1,0 +1,77 @@
+titre: Jonathan Livingston Seagull
+auteur: Richard Bach (1970)
+jour: 4
+min: 10
+type: resume
+niveau: A2
+intro: Une mouette ne veut pas seulement voler pour manger : elle veut voler pour le plaisir de voler, toujours mieux. Le livre de Richard Bach est protégé : voici l’histoire racontée en anglais simple.
+source: Histoire racontée en anglais simple pour Speak Up, d’après le livre de Richard Bach (texte original protégé par le droit d’auteur).
+---
+##
+EN: Jonathan is a young seagull, but he is not like the other birds.
+FR: Jonathan est une jeune mouette, mais il n’est pas comme les autres oiseaux.
+G: young = jeune ; seagull = mouette ; is not like = n’est pas comme ; birds = oiseaux
+EN: For most seagulls, flying is just a way to find food.
+FR: Pour la plupart des mouettes, voler est juste un moyen de trouver à manger.
+G: most = la plupart des ; flying = voler ; just = juste ; a way to = un moyen de ; find food = trouver à manger
+EN: They fly from the beach to the fishing boats and back again, every day, all their lives.
+FR: Elles volent de la plage aux bateaux de pêche et reviennent, tous les jours, toute leur vie.
+G: fly = volent ; beach = plage ; fishing boats = bateaux de pêche ; back again = reviennent ; every day = tous les jours ; all their lives = toute leur vie
+EN: For Jonathan, flying is the most important thing in the world.
+FR: Pour Jonathan, voler est la chose la plus importante au monde.
+G: the most important thing = la chose la plus importante ; in the world = au monde
+##
+EN: He spends hours alone over the sea, practising.
+FR: Il passe des heures seul au-dessus de la mer, à s’entraîner.
+G: spends hours = passe des heures ; alone = seul ; over the sea = au-dessus de la mer ; practising = s’entraîner
+EN: He tries to fly lower, slower, and then faster than any gull before him.
+FR: Il essaie de voler plus bas, plus lentement, puis plus vite qu’aucune mouette avant lui.
+G: tries = essaie ; lower = plus bas ; slower = plus lentement ; faster = plus vite ; any gull before him = qu’aucune mouette avant lui
+EN: He often falls into the water, but he gets up and tries again.
+FR: Il tombe souvent dans l’eau, mais il se relève et recommence.
+G: often = souvent ; falls into = tombe souvent dans ; gets up = se relève ; tries again = recommence
+EN: His parents are worried. "Why can't you be like the others?" his mother asks.
+FR: Ses parents sont inquiets. « Pourquoi tu ne peux pas être comme les autres ? » demande sa mère.
+G: worried = inquiets ; Why can't you = Pourquoi tu ne peux pas ; the others = les autres ; asks = demande
+EN: "Look at you! You are only bones and feathers!"
+FR: « Regarde-toi ! Tu n’as plus que les os et les plumes ! »
+G: Look at you = Regarde-toi ; only = n’as plus que ; bones = os ; feathers = plumes
+##
+EN: One day, Jonathan flies faster than seventy miles an hour, then over two hundred.
+FR: Un jour, Jonathan vole à plus de soixante-dix miles à l’heure, puis à plus de deux cents.
+G: One day = Un jour ; faster than = à plus de ; miles an hour = miles à l’heure ; over = plus de
+EN: He is very proud, and he wants to share his discovery with the Flock.
+FR: Il est très fier, et il veut partager sa découverte avec la Volée.
+G: proud = fier ; share = partager ; discovery = découverte ; Flock = Volée
+EN: But the Elders are angry. For them, he has broken the rules.
+FR: Mais les Anciens sont en colère. Pour eux, il a enfreint les règles.
+G: Elders = Anciens ; angry = en colère ; has broken = a enfreint ; rules = règles
+EN: They send him away, and he must live alone, far from his family.
+FR: Ils le chassent, et il doit vivre seul, loin de sa famille.
+G: send him away = le chassent ; must = doit ; far from = loin de
+##
+EN: Jonathan is sad, but he does not stop flying.
+FR: Jonathan est triste, mais il n’arrête pas de voler.
+G: sad = triste ; does not stop = n’arrête pas
+EN: Years later, two shining gulls come to find him.
+FR: Des années plus tard, deux mouettes lumineuses viennent le chercher.
+G: Years later = Des années plus tard ; shining = lumineuses ; come to find him = viennent le chercher
+EN: They take him to a new place, where every gull loves to fly.
+FR: Elles l’emmènent dans un nouvel endroit, où chaque mouette aime voler.
+G: take him = l’emmènent ; place = endroit ; loves to fly = aime voler
+EN: There, a wise old gull called Chiang teaches him a great secret: to fly perfectly, you must first believe that you are already free.
+FR: Là-bas, une vieille mouette sage qui s’appelle Chiang lui apprend un grand secret : pour voler parfaitement, il faut d’abord croire qu’on est déjà libre.
+G: wise = sage ; teaches = lui apprend ; secret = secret ; perfectly = parfaitement ; you must first believe = il faut d’abord croire ; already = déjà ; free = libre
+##
+EN: In the end, Jonathan goes back to his old Flock.
+FR: À la fin, Jonathan retourne vers son ancienne Volée.
+G: In the end = À la fin ; goes back = retourne ; old = ancienne
+EN: He becomes a teacher for the young gulls who, like him, want more from life.
+FR: Il devient le professeur des jeunes mouettes qui, comme lui, attendent plus de la vie.
+G: becomes = devient ; teacher = professeur ; like him = comme lui ; want more from life = attendent plus de la vie
+EN: The message of the book is simple: do what you love, practise every day, and don't let others decide your limits.
+FR: Le message du livre est simple : fais ce que tu aimes, entraîne-toi chaque jour, et ne laisse pas les autres décider de tes limites.
+G: message = message ; do what you love = fais ce que tu aimes ; practise = entraîne-toi ; don't let = ne laisse pas ; decide = décider ; limits = limites
+EN: It is a good message for learning English too!
+FR: C’est aussi un bon message pour apprendre l’anglais !
+G: learning = apprendre ; too = aussi
