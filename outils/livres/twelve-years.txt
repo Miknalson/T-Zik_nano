@@ -53,3 +53,8 @@ G: belonged to = appartenaient à ; by the name of = du nom de ; one of whom = d
 EN: He brought with him Mintus Northup, my father.
 FR: Il emmena avec lui Mintus Northup, mon père.
 G: brought with him = emmena avec lui ; father = père
+##QUIZ
+Q: What happened to Solomon Northup? | He was free, then kidnapped and sold as a slave | He was born a slave | He was a soldier | Né libre (« born a freeman »), il a été « kidnapped and sold into Slavery ».
+Q: How long was he a slave? | Twelve years | Thirty years | One year | « after a bondage of twelve years » : douze ans de servitude.
+Q: What does he want to write? | A true story, without exaggeration | A novel | A poem | « to give a candid and truthful statement of facts ... without exaggeration » : un récit vrai et honnête.
+Q: Where did his father's family live as slaves? | In Rhode Island | In Louisiana | In England | « my ancestors on the paternal side were slaves in Rhode Island ».

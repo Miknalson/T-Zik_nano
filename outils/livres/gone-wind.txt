@@ -78,3 +78,8 @@ G: Alone = Seule ; decides = décide ; go back = retourner ; strength = force
 EN: She says to herself: "Tomorrow is another day."
 FR: Elle se dit : « Demain est un autre jour. »
 G: says to herself = se dit ; Tomorrow = Demain ; another day = un autre jour
+##QUIZ
+Q: Who does Scarlett love at the beginning? | Ashley Wilkes | Rhett Butler | Her cousin | « she only wants one: Ashley Wilkes ». Rhett n’arrive qu’après.
+Q: What is Tara? | Her father's cotton farm | A city | A friend | « She lives on Tara, her father's big cotton farm » : c’est la plantation de son père.
+Q: What promise does Scarlett make in the field? | Never to be hungry again | To marry Ashley | To leave Tara | « I will never be hungry again » : je n’aurai plus jamais faim.
+Q: Why does Rhett leave her? | He is tired of waiting for her love | He goes to war | He loses his money | « He leaves her, tired of waiting » : fatigué d’attendre qu’elle l’aime.

@@ -75,3 +75,8 @@ G: message = message ; do what you love = fais ce que tu aimes ; practise = entr
 EN: It is a good message for learning English too!
 FR: C’est aussi un bon message pour apprendre l’anglais !
 G: learning = apprendre ; too = aussi
+##QUIZ
+Q: For most seagulls, what is flying for? | Finding food | Having fun | Travelling | « For most seagulls, flying is just a way to find food. »
+Q: What does Jonathan do every day? | He practises flying alone | He fishes with the Flock | He sleeps on the beach | « He spends hours alone over the sea, practising. »
+Q: Why do the Elders send him away? | They think he has broken the rules | He is ill | He stole food | « For them, he has broken the rules » : pour eux, il a enfreint les règles.
+Q: What does Jonathan become at the end? | A teacher for young gulls | The king of the Flock | A fisherman | « He becomes a teacher for the young gulls » : il devient leur professeur.

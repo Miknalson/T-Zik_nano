@@ -69,3 +69,8 @@ G: jewel thief = voleur de bijoux ; may be hiding = se cache peut-être ; among 
 EN: Who is the killer? And who is Anthony Cade really? The answer will surprise you.
 FR: Qui est l’assassin ? Et qui est vraiment Anthony Cade ? La réponse va vous surprendre.
 G: killer = l’assassin ; really = vraiment ; will surprise you = va vous surprendre
+##QUIZ
+Q: Why is Anthony Cade bored in Africa? | He wants adventure | He has no money | He is ill | « he is bored. He wants adventure. »
+Q: What two things must Anthony take to England? | Memoirs and old letters | Gold and jewels | A map and a key | Jimmy lui confie les mémoires d’un homme politique et un paquet de vieilles lettres.
+Q: What happens at Chimneys on the first night? | Prince Michael is killed | There is a fire | The letters are found | Un coup de feu dans la nuit : le matin, on trouve le prince Michel mort.
+Q: Who comes to investigate? | Superintendent Battle | Jimmy McGrath | The king | « Superintendent Battle from Scotland Yard arrives to investigate. »

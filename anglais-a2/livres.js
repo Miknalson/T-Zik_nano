@@ -31,7 +31,7 @@ function vLivres(){
   <div class="tip" style="margin:0 0 12px">📖 ${lus}/14 lus · <b>Texte original</b> = le vrai début du livre (libre de droits). <b>Version facile</b> = le livre est encore protégé par le droit d’auteur, alors c’est l’histoire racontée en anglais simple.</div>
   ${LIVRES.map((b,i)=>`<button class="card" style="display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;color:var(--ink);margin:0 0 8px;padding:10px 12px;cursor:pointer" onclick="vLivre('${b[0]}')">
     <div style="width:44px;height:58px;flex:none;border-radius:5px;background:${b[4]};display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:inset -5px 0 0 rgba(0,0,0,.2)">${b[3]}</div>
-    <div style="flex:1;min-width:0"><div class="mute" style="font-size:13px">Jour ${i+1} · ${LV_TYPE[b[0]]}${st[b[0]]?' · ✅ lu':''}</div><b style="font-size:16px">${esc(b[1])}</b><div class="mute" style="font-size:13px">${esc(b[2])}</div></div></button>`).join('')}<div style="height:20px"></div>`;
+    <div style="flex:1;min-width:0"><div class="mute" style="font-size:13px">Jour ${i+1} · ${LV_TYPE[b[0]]}${st[b[0]]?' · ✅ lu':''}${st[b[0]+'_quiz']!==undefined?' · '+st[b[0]+'_quiz']+'/4':''}</div><b style="font-size:16px">${esc(b[1])}</b><div class="mute" style="font-size:13px">${esc(b[2])}</div></div></button>`).join('')}<div style="height:20px"></div>`;
 }
 async function vLivre(id){
   LV_BOOK.id=id;LV_BOOK.mot=null;lvSheet(false);window.scrollTo(0,0);
@@ -49,7 +49,29 @@ async function vLivre(id){
   <div class="row" style="margin:0 0 10px;gap:6px"><button class="btn" style="width:auto" onclick="lvAll(false)">🔊 Écouter</button><button class="btn" style="width:auto" onclick="lvAll(true)">🐢 Lentement</button></div>
   <div class="lv-text">${html}</div>
   <div class="mute" style="font-size:13px;margin:8px 0">${esc(b.source||'')}</div>
+  ${lvQuizHtml(b)}
   <button class="btn primary" style="width:100%;margin-bottom:55vh" onclick="lvFini('${id}')">${st[id]?'✅ Déjà lu · relire demain':'✅ J’ai fini ma lecture du jour'}</button>`;
+}
+/* Questions de fin de lecture : choix mélangés, explication en français après chaque réponse. */
+function lvQuizHtml(b){
+  if(!b.quiz||!b.quiz.length)return '';
+  LV_BOOK.quiz={id:b.id,rep:{},ok:0};
+  return `<h2 style="margin-top:18px">✅ As-tu compris ?</h2><p class="mute">Touche la bonne réponse. Une explication s’affiche ensuite.</p>
+  ${b.quiz.map((q,qi)=>{const c=[...q.c].sort(()=>Math.random()-.5);
+    return `<div class="card" id="lvq${qi}"><div class="mute" style="font-size:13px">Question ${qi+1}/${b.quiz.length}</div><h3 style="margin:4px 0 8px">${esc(q.q)} <button class="btn lv-qs" onclick="say(_t[${T(q.q)}])">🔊</button></h3>
+    ${c.map(x=>`<button class="btn lv-qc" style="display:block;width:100%;text-align:left;margin:0 0 6px;color:var(--ink)" onclick="lvRep(${qi},this,_t[${T(x)}])">${esc(x)}</button>`).join('')}<div class="lv-why"></div></div>`}).join('')}
+  <div id="lvscore"></div>`;
+}
+function lvRep(qi,btn,x){
+  const Z=LV_BOOK.quiz,b=LV_BOOK.d[LV_BOOK.id];if(!Z||Z.rep[qi]!==undefined)return;
+  const q=b.quiz[qi],ok=x===q.a,box=document.getElementById('lvq'+qi);Z.rep[qi]=ok;if(ok)Z.ok++;
+  box.querySelectorAll('.lv-qc').forEach(e=>{e.disabled=true;if(e.textContent===q.a){e.style.background='#248a3d';e.style.color='#fff'}});
+  if(!ok){btn.style.background='#c0392b';btn.style.color='#fff'}
+  box.querySelector('.lv-why').innerHTML=`<div class="tip">${ok?'✅ Bravo !':'❌ La bonne réponse : <b>'+esc(q.a)+'</b>'}<br>💡 ${esc(q.why)}</div>`;
+  const n=Object.keys(Z.rep).length;
+  if(n===b.quiz.length){const st=lvState(),k=Z.id+'_quiz';st[k]=Math.max(st[k]||0,Z.ok);save();
+    document.getElementById('lvscore').innerHTML=`<div class="card" style="text-align:center"><div style="font-size:42px">${Z.ok===n?'🏆':Z.ok>=n/2?'👍':'📖'}</div><h3>${Z.ok}/${n} bonnes réponses</h3><div class="mute">${Z.ok===n?'Parfait, tu as tout compris !':Z.ok>=n/2?'Bien ! Relis les phrases des questions ratées.':'Relis le texte en touchant les mots, puis réessaie demain.'}</div></div>`;
+    if(Z.ok===n&&typeof confetti==='function')confetti()}
 }
 function lvWords(en,pi,si){
   // Chaque mot devient touchable ; la ponctuation reste du texte simple.
@@ -101,6 +123,8 @@ function lvFini(id){lvState()[id]=new Date().toISOString().slice(0,10);save();lv
 .lv-s.on{background:rgba(232,163,23,.18);border-radius:4px}
 .lv-hl{background:#e8a317;color:#111;border-radius:4px;padding:0 2px}
 #lvsheet{position:fixed;left:6px;right:6px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:25;max-height:46vh;overflow:auto;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:8px 12px 10px;box-shadow:0 -8px 30px rgba(0,0,0,.35);font-size:15px}
+#view .lv-qc:disabled{opacity:1;cursor:default}
+#view .lv-qs{width:auto;min-height:30px;padding:2px 8px;margin:0;font-size:13px;vertical-align:middle}
 #lvsheet .lv-b{width:auto;min-height:34px;padding:4px 10px;margin:0;font-size:14px}
 #lvsheet .lv-en{font-size:16px;line-height:1.45;margin-top:6px}#lvsheet .lv-fr{font-size:16px;line-height:1.45;margin-top:6px;color:var(--mute)}#lvsheet .lv-fr .lv-hl{color:#111}
 .lv-sens{color:var(--brand)}`;document.head.appendChild(st)})();

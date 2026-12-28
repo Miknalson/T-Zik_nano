@@ -66,3 +66,8 @@ G: blankets = couvertures ; axe = hache ; coffee-pot = cafetière ; frying-pan =
 EN: but prominent, occupying most of the space, was the long and narrow oblong box.
 FR: mais ce qu’on voyait surtout, et qui occupait presque toute la place, c’était la longue boîte étroite et rectangulaire.
 G: prominent = ce qu’on voyait surtout ; occupying = occupait ; most of the space = presque toute la place
+##QUIZ
+Q: What season is it? | Winter | Summer | Spring | Tout est gelé : « frozen waterway », « frost », « snow ». C’est l’hiver du Grand Nord.
+Q: What is pulling the sled? | A string of dogs that look like wolves | Horses | Two men | « Down the frozen waterway toiled a string of wolfish dogs. »
+Q: What happens to the dogs' breath? | It freezes in the air | It turns into smoke | It makes music | « Their breath froze in the air » : leur souffle gèle et forme du givre sur leurs poils.
+Q: What takes most of the space on the sled? | A long narrow box | Blankets | A coffee-pot | « occupying most of the space, was the long and narrow oblong box » : une longue boîte étroite (un cercueil, en réalité).

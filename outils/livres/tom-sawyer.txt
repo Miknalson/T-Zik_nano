@@ -111,3 +111,8 @@ G: whirled round = fit volte-face ; snatched = releva vivement ; skirts = jupes 
 EN: The lad fled on the instant, scrambled up the high board-fence, and disappeared over it.
 FR: Le gamin s’enfuit à l’instant même, escalada la haute palissade et disparut de l’autre côté.
 G: lad = gamin ; fled = s’enfuit ; on the instant = à l’instant même ; scrambled up = escalada ; board-fence = palissade ; disappeared over it = disparut de l’autre côté
+##QUIZ
+Q: Where is Tom hiding? | In the closet | Under the bed | In the garden | « I might 'a' thought of that closet » : il était dans le placard. Sous le lit, la tante ne trouve que le chat.
+Q: What has Tom been eating? | Jam | Cake | Tomatoes | « It's jam--that's what it is » : c’est de la confiture.
+Q: Why does Aunt Polly rarely look through her glasses? | They are for style, not for seeing | They are broken | She has perfect eyes | Elles sont « built for style, not service » : pour faire chic, pas pour voir.
+Q: How does Tom escape? | He makes his aunt look behind her | He cries | He runs under the bed | « Look behind you, aunt! » Elle se retourne, et il s’enfuit par-dessus la palissade.

@@ -79,3 +79,8 @@ G: mounted = suis montée ; window-seat = banquette de la fenêtre ; gathering u
 EN: and, having drawn the red moreen curtain nearly close, I was shrined in double retirement.
 FR: et, après avoir presque fermé le rideau de laine rouge, j’étais à l’abri, doublement retirée du monde.
 G: having drawn = après avoir presque fermé ; moreen = de laine ; curtain = rideau ; nearly = presque ; shrined = à l’abri ; double retirement = doublement retirée du monde
+##QUIZ
+Q: Why can't they go for a walk? | The weather is cold and rainy | Jane is ill | Mrs. Reed is angry | Le vent froid a apporté des nuages sombres et une pluie « si pénétrante » : sortir est « out of the question ».
+Q: How does Jane feel about long walks? | She never liked them | She loves them | She is afraid of them | « I was glad of it: I never liked long walks » : elle est contente de ne pas sortir.
+Q: Why does Mrs. Reed keep Jane away from the group? | She wants Jane to be more sociable and natural | Jane is too young | Jane is sick | Mrs Reed veut d’abord que Jane acquière un caractère « more sociable and childlike » ; en attendant, elle l’exclut.
+Q: Where does Jane hide with her book? | In the window-seat, behind a red curtain | Under the sofa | In her bedroom | « I mounted into the window-seat » et elle ferme presque « the red moreen curtain » : elle se cache derrière le rideau rouge.
