@@ -1,0 +1,81 @@
+titre: Jane Eyre
+auteur: Charlotte Brontë (1847)
+jour: 2
+min: 15
+type: original
+niveau: B2-C1 (texte de 1847)
+intro: Jane, 10 ans, est orpheline. Elle vit chez sa tante, Mrs Reed, qui ne l’aime pas et la tient à l’écart de ses propres enfants. Voici le vrai début du roman : la langue est ancienne, touchez chaque mot qui bloque.
+source: Texte original : Charlotte Brontë, Jane Eyre, chapitre 1 (domaine public, Project Gutenberg n° 1260). Traduction et notes : Speak Up.
+---
+##
+EN: There was no possibility of taking a walk that day.
+FR: Il n’y avait aucune possibilité de faire une promenade ce jour-là.
+G: There was no possibility = Il n’y avait aucune possibilité ; taking a walk = faire une promenade ; that day = ce jour-là
+EN: We had been wandering, indeed, in the leafless shrubbery an hour in the morning;
+FR: Nous avions certes erré une heure le matin dans les bosquets sans feuilles ;
+G: had been wandering = avions certes erré ; indeed = certes ; leafless = sans feuilles ; shrubbery = bosquets
+EN: but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further out-door exercise was now out of the question.
+FR: mais depuis le dîner (Mrs Reed, quand il n’y avait pas d’invités, dînait tôt), le vent froid d’hiver avait apporté des nuages si sombres et une pluie si pénétrante qu’il était désormais hors de question de sortir davantage.
+G: since dinner = depuis le dîner ; company = invités ; dined early = dînait tôt ; had brought = avait apporté ; sombre = sombres ; penetrating = pénétrante ; further = davantage ; out-door exercise = sortir ; out of the question = hors de question
+##
+EN: I was glad of it: I never liked long walks, especially on chilly afternoons:
+FR: J’en étais contente : je n’ai jamais aimé les longues promenades, surtout les après-midi frisquets :
+G: I was glad of it = J’en étais contente ; never liked = n’ai jamais aimé ; especially = surtout ; chilly = frisquets ; afternoons = après-midi
+EN: dreadful to me was the coming home in the raw twilight, with nipped fingers and toes,
+FR: ce qui m’était terrible, c’était de rentrer dans le crépuscule glacial, les doigts et les orteils pincés par le froid,
+G: dreadful = terrible ; the coming home = rentrer ; raw = glacial ; twilight = crépuscule ; nipped = pincés par le froid ; toes = orteils
+EN: and a heart saddened by the chidings of Bessie, the nurse,
+FR: et le cœur attristé par les réprimandes de Bessie, la bonne d’enfants,
+G: heart = cœur ; saddened = attristé ; chidings = réprimandes ; nurse = la bonne d’enfants
+EN: and humbled by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed.
+FR: et humilié par la conscience de mon infériorité physique face à Eliza, John et Georgiana Reed.
+G: humbled = humilié ; consciousness = conscience ; inferiority to = infériorité physique face à
+##
+EN: The said Eliza, John, and Georgiana were now clustered round their mama in the drawing-room:
+FR: Lesdits Eliza, John et Georgiana étaient maintenant groupés autour de leur maman dans le salon :
+G: The said = Lesdits ; clustered = groupés ; round = autour de ; drawing-room = salon
+EN: she lay reclined on a sofa by the fireside, and with her darlings about her (for the time neither quarrelling nor crying) looked perfectly happy.
+FR: elle était allongée sur un canapé près du feu et, avec ses chéris autour d’elle (qui, pour une fois, ne se disputaient pas et ne pleuraient pas), elle avait l’air parfaitement heureuse.
+G: lay reclined = était allongée ; by the fireside = près du feu ; darlings = chéris ; about her = autour d’elle ; for the time = pour une fois ; quarrelling = se disputaient ; crying = pleuraient ; looked = avait l’air ; perfectly = parfaitement
+EN: Me, she had dispensed from joining the group;
+FR: Moi, elle m’avait dispensée de me joindre au groupe ;
+G: had dispensed from = m’avait dispensée de ; joining = me joindre
+EN: saying, "She regretted to be under the necessity of keeping me at a distance;
+FR: en disant « qu’elle regrettait d’être dans l’obligation de me tenir à distance ;
+G: regretted = regrettait ; under the necessity = dans l’obligation ; keeping me at a distance = me tenir à distance
+EN: but that until she heard from Bessie, and could discover by her own observation, that I was endeavouring in good earnest to acquire a more sociable and childlike disposition,
+FR: mais que tant que Bessie ne lui aurait pas dit, et qu’elle ne pourrait pas constater par elle-même, que je m’efforçais sérieusement d’acquérir un caractère plus sociable et plus enfantin,
+G: until = tant que ; heard from = lui aurait pas dit ; own observation = par elle-même ; endeavouring = m’efforçais ; in good earnest = sérieusement ; acquire = acquérir ; childlike = enfantin ; disposition = caractère
+EN: a more attractive and sprightly manner--something lighter, franker, more natural, as it were--
+FR: des manières plus aimables et plus vives (quelque chose de plus léger, de plus franc, de plus naturel, pour ainsi dire),
+G: attractive = aimables ; sprightly = vives ; manner = manières ; lighter = léger ; franker = franc ; as it were = pour ainsi dire
+EN: she really must exclude me from privileges intended only for contented, happy, little children."
+FR: elle devait vraiment m’exclure des privilèges réservés aux petits enfants contents et heureux ».
+G: must = devait ; exclude = m’exclure ; intended only for = réservés aux ; contented = contents
+##
+EN: "What does Bessie say I have done?" I asked.
+FR: « Qu’est-ce que Bessie dit que j’ai fait ? » ai-je demandé.
+G: have done = j’ai fait ; asked = ai-je demandé
+##
+EN: "Jane, I don't like cavillers or questioners;
+FR: « Jane, je n’aime pas les ergoteurs ni ceux qui posent des questions ;
+G: cavillers = ergoteurs ; questioners = ceux qui posent des questions
+EN: besides, there is something truly forbidding in a child taking up her elders in that manner.
+FR: d’ailleurs, il y a quelque chose de vraiment déplaisant chez une enfant qui reprend ainsi ses aînés.
+G: besides = d’ailleurs ; truly = vraiment ; forbidding = déplaisant ; taking up = reprend ; elders = aînés ; in that manner = ainsi
+EN: Be seated somewhere; and until you can speak pleasantly, remain silent."
+FR: Assieds-toi quelque part ; et tant que tu ne sauras pas parler aimablement, tais-toi. »
+G: Be seated = Assieds-toi ; somewhere = quelque part ; pleasantly = aimablement ; remain silent = tais-toi
+##
+EN: A breakfast-room adjoined the drawing-room, I slipped in there.
+FR: Une petite salle à manger touchait le salon ; je m’y suis glissée.
+G: breakfast-room = petite salle à manger ; adjoined = touchait ; slipped in = m’y suis glissée
+EN: It contained a bookcase: I soon possessed myself of a volume, taking care that it should be one stored with pictures.
+FR: Elle contenait une bibliothèque : je me suis vite emparée d’un volume, en prenant soin qu’il soit rempli d’images.
+G: contained = contenait ; bookcase = bibliothèque ; soon = vite ; possessed myself of = me suis vite emparée ; volume = volume ; taking care = en prenant soin ; stored with = rempli d’ ; pictures = images
+EN: I mounted into the window-seat: gathering up my feet, I sat cross-legged, like a Turk;
+FR: Je suis montée sur la banquette de la fenêtre : repliant mes pieds, je me suis assise en tailleur, comme un Turc ;
+G: mounted = suis montée ; window-seat = banquette de la fenêtre ; gathering up = repliant ; feet = pieds ; sat cross-legged = me suis assise en tailleur
+EN: and, having drawn the red moreen curtain nearly close, I was shrined in double retirement.
+FR: et, après avoir presque fermé le rideau de laine rouge, j’étais à l’abri, doublement retirée du monde.
+G: having drawn = après avoir presque fermé ; moreen = de laine ; curtain = rideau ; nearly = presque ; shrined = à l’abri ; double retirement = doublement retirée du monde

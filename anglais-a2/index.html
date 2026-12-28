@@ -985,6 +985,7 @@ function vCourse(){
    <div class="card node" style="flex-direction:column;text-align:center;margin:0" onclick="vSceneList()"><div class="ic">💬</div><h3>Mini-conversations</h3><div class="mute">${SCENES.length} situations</div></div>
    <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2;background:var(--soft)" onclick="vToeic()"><div class="ic">🎓</div><h3>TOEIC</h3><div class="mute">7 parties + test express · explications en français</div></div>
    <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2;background:var(--soft)" onclick="vHypno()"><div class="ic">🌙</div><h3>Hypnose</h3><div class="mute">Écoute en boucle anglais → français, toujours différente</div></div>
+   <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2" onclick="vLivres()"><div class="ic">📚</div><h3>Bibliothèque · 14 livres</h3><div class="mute">Un livre par jour, 10 à 15 min · touchez un mot : la phrase est traduite et le mot surligné</div></div>
    <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2" onclick="vLecons()"><div class="ic">📬</div><h3>Terminaisons, GET et leçons du jour</h3><div class="mute">-tion, -té → -ty, -eux → -ous… · les sens de GET · expressions et scènes des notifications</div></div>
    <div class="card node" style="flex-direction:column;text-align:center;margin:0;grid-column:span 2" onclick="startComp()"><div class="ic">🎧</div><h3>Compréhension</h3><div class="mute">Écoute et lecture adaptées à votre niveau</div></div>
    <button class="card node" style="text-align:left;grid-column:span 2;width:100%;font:inherit;color:var(--ink)" onclick="generalMenu()"><div class="ic">📖</div><div><h3>Anglais général · 212 exercices</h3><div class="mute">Grammaire, vocabulaire, conjugaison et compréhension · 34 séries corrigées</div></div></button></div>
@@ -3615,6 +3616,7 @@ GENERAL_HYPNO.forEach(theme=>{
 
 if(location.hash==='#mictest'){head();drawNav();vMicTest()}else render();
 </script>
+<script src="livres.js"></script>
 </body>
 </html>
 

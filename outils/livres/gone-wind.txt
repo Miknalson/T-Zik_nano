@@ -1,0 +1,80 @@
+titre: Gone with the Wind
+auteur: Margaret Mitchell (1936)
+jour: 5
+min: 12
+type: resume
+niveau: A2-B1
+intro: Scarlett O’Hara, jeune femme du Sud des États-Unis, traverse la guerre de Sécession et la ruine sans jamais abandonner sa terre, Tara. Le roman est encore protégé : voici l’histoire racontée en anglais simple.
+source: Histoire racontée en anglais simple pour Speak Up, d’après le roman de Margaret Mitchell (texte original protégé par le droit d’auteur).
+---
+##
+EN: The story begins in Georgia, in the south of the United States, in 1861.
+FR: L’histoire commence en Géorgie, dans le sud des États-Unis, en 1861.
+G: story = L’histoire ; begins = commence ; south = sud ; United States = États-Unis
+EN: Scarlett O'Hara is sixteen years old, beautiful and very sure of herself.
+FR: Scarlett O’Hara a seize ans ; elle est belle et très sûre d’elle.
+G: is sixteen years old = a seize ans ; beautiful = belle ; sure of herself = sûre d’elle
+EN: She lives on Tara, her father's big cotton farm.
+FR: Elle vit à Tara, la grande plantation de coton de son père.
+G: lives on = vit à ; father's = de son père ; cotton farm = plantation de coton
+EN: Many young men are in love with her, but she only wants one: Ashley Wilkes.
+FR: Beaucoup de jeunes hommes sont amoureux d’elle, mais elle n’en veut qu’un : Ashley Wilkes.
+G: Many = Beaucoup de ; are in love with = sont amoureux d’ ; only wants one = n’en veut qu’un
+##
+EN: At a party, she learns some terrible news: Ashley is going to marry his cousin, the gentle Melanie.
+FR: À une fête, elle apprend une terrible nouvelle : Ashley va épouser sa cousine, la douce Melanie.
+G: party = fête ; learns = apprend ; news = nouvelle ; is going to marry = va épouser ; gentle = douce
+EN: Scarlett is so angry that she breaks a vase against the wall.
+FR: Scarlett est tellement en colère qu’elle brise un vase contre le mur.
+G: so angry that = tellement en colère qu’ ; breaks = brise ; against = contre ; wall = mur
+EN: A tall, dark man sees everything and laughs. His name is Rhett Butler.
+FR: Un homme grand et brun voit tout et se met à rire. Il s’appelle Rhett Butler.
+G: tall = grand ; dark = brun ; sees everything = voit tout ; laughs = se met à rire ; His name is = Il s’appelle
+EN: The same day, the war between the North and the South begins.
+FR: Le même jour, la guerre entre le Nord et le Sud commence.
+G: The same day = Le même jour ; war = guerre ; between = entre
+##
+EN: The war is long and hard. The young men leave to fight, and many never come back.
+FR: La guerre est longue et dure. Les jeunes hommes partent se battre, et beaucoup ne reviennent jamais.
+G: long = longue ; hard = dure ; leave to fight = partent se battre ; never come back = ne reviennent jamais
+EN: In 1864, the city of Atlanta is on fire.
+FR: En 1864, la ville d’Atlanta est en feu.
+G: city = ville ; on fire = en feu
+EN: Scarlett escapes with Melanie and her new baby, and Rhett helps them get out of the city.
+FR: Scarlett s’enfuit avec Melanie et son nouveau-né, et Rhett les aide à sortir de la ville.
+G: escapes = s’enfuit ; new baby = nouveau-né ; helps them = les aide ; get out of = sortir de
+EN: When she finally arrives home, Tara is still standing, but everything is lost.
+FR: Quand elle arrive enfin chez elle, Tara est toujours debout, mais tout est perdu.
+G: finally = enfin ; arrives home = arrive enfin chez elle ; still standing = toujours debout ; everything is lost = tout est perdu
+EN: Her mother is dead, her father is lost in his mind, and there is nothing to eat.
+FR: Sa mère est morte, son père a perdu la raison, et il n’y a rien à manger.
+G: dead = morte ; lost in his mind = a perdu la raison ; nothing to eat = rien à manger
+##
+EN: In the empty field, Scarlett pulls a vegetable out of the earth, and she makes a promise.
+FR: Dans le champ vide, Scarlett arrache un légume de la terre, et elle fait une promesse.
+G: empty = vide ; field = champ ; pulls = arrache ; vegetable = légume ; earth = terre ; makes a promise = fait une promesse
+EN: "I will never be hungry again."
+FR: « Je n’aurai plus jamais faim. »
+G: never = jamais ; hungry = faim ; again = plus
+EN: From that moment, she works like a man to save her land.
+FR: À partir de ce moment, elle travaille comme un homme pour sauver sa terre.
+G: From that moment = À partir de ce moment ; works like = travaille comme ; save = sauver ; land = terre
+EN: She is hard, she lies, and she marries for money, but she never gives up.
+FR: Elle est dure, elle ment et elle se marie pour l’argent, mais elle n’abandonne jamais.
+G: lies = ment ; marries for money = se marie pour l’argent ; never gives up = n’abandonne jamais
+##
+EN: Later, she marries Rhett. He loves her, but she still dreams of Ashley.
+FR: Plus tard, elle épouse Rhett. Il l’aime, mais elle rêve encore d’Ashley.
+G: Later = Plus tard ; marries = épouse ; still = encore ; dreams of = rêve encore d’
+EN: When Scarlett finally understands that she loves Rhett, it is too late.
+FR: Quand Scarlett comprend enfin qu’elle aime Rhett, il est trop tard.
+G: understands = comprend ; too late = trop tard
+EN: He leaves her, tired of waiting.
+FR: Il la quitte, fatigué d’attendre.
+G: leaves her = la quitte ; tired of waiting = fatigué d’attendre
+EN: Alone, Scarlett decides to go back to Tara, her home and her strength.
+FR: Seule, Scarlett décide de retourner à Tara, sa maison et sa force.
+G: Alone = Seule ; decides = décide ; go back = retourner ; strength = force
+EN: She says to herself: "Tomorrow is another day."
+FR: Elle se dit : « Demain est un autre jour. »
+G: says to herself = se dit ; Tomorrow = Demain ; another day = un autre jour

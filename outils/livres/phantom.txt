@@ -1,0 +1,69 @@
+titre: The Phantom of the Opera
+auteur: Gaston Leroux (1910), traduit en anglais en 1911
+jour: 6
+min: 12
+type: original
+niveau: B2
+intro: Paris, l’Opéra Garnier. Le soir du gala d’adieu des directeurs, des petites danseuses affolées se réfugient dans la loge d’une danseuse étoile : elles ont vu le fantôme. Vrai début du roman, dans sa traduction anglaise de 1911.
+source: Texte original : Gaston Leroux, The Phantom of the Opera, chapitre 1, traduction anglaise d’Alexander Teixeira de Mattos (domaine public, Project Gutenberg n° 175). Traduction française et notes : Speak Up.
+---
+##
+EN: It was the evening on which MM. Debienne and Poligny, the managers of the Opera, were giving a last gala performance to mark their retirement.
+FR: C’était le soir où MM. Debienne et Poligny, les directeurs de l’Opéra, donnaient une dernière représentation de gala pour fêter leur départ.
+G: evening = soir ; on which = où ; managers = directeurs ; last = dernière ; gala performance = représentation de gala ; to mark = pour fêter ; retirement = départ
+EN: Suddenly the dressing-room of La Sorelli, one of the principal dancers, was invaded by half-a-dozen young ladies of the ballet,
+FR: Soudain, la loge de la Sorelli, l’une des premières danseuses, fut envahie par une demi-douzaine de jeunes filles du ballet,
+G: Suddenly = Soudain ; dressing-room = loge ; principal dancers = premières danseuses ; was invaded = fut envahie ; half-a-dozen = demi-douzaine ; young ladies = jeunes filles
+EN: who had come up from the stage after "dancing" Polyeucte.
+FR: qui remontaient de la scène après avoir « dansé » Polyeucte.
+G: had come up = remontaient ; stage = scène ; after = après avoir
+EN: They rushed in amid great confusion, some giving vent to forced and unnatural laughter, others to cries of terror.
+FR: Elles entrèrent en se bousculant dans une grande confusion, les unes en laissant échapper des rires forcés et peu naturels, les autres des cris de terreur.
+G: rushed in = entrèrent en se bousculant ; amid = dans ; confusion = confusion ; giving vent to = en laissant échapper ; forced = forcés ; unnatural = peu naturels ; laughter = rires ; cries = cris ; terror = terreur
+##
+EN: Sorelli, who wished to be alone for a moment to "run through" the speech which she was to make to the resigning managers,
+FR: La Sorelli, qui voulait être seule un moment pour « repasser » le discours qu’elle devait faire aux directeurs sur le départ,
+G: wished = voulait ; for a moment = un moment ; run through = repasser ; speech = discours ; was to make = devait faire ; resigning = sur le départ
+EN: looked around angrily at the mad and tumultuous crowd.
+FR: regarda avec colère autour d’elle cette foule folle et bruyante.
+G: looked around = regarda avec colère autour d’elle ; angrily = avec colère ; mad = folle ; tumultuous = bruyante ; crowd = foule
+EN: It was little Jammes--the girl with the tip-tilted nose, the forget-me-not eyes, the rose-red cheeks and the lily-white neck and shoulders--
+FR: Ce fut la petite Jammes (la fille au nez retroussé, aux yeux de myosotis, aux joues roses et au cou et aux épaules blancs comme le lys)
+G: tip-tilted nose = nez retroussé ; forget-me-not eyes = yeux de myosotis ; rose-red cheeks = joues roses ; lily-white = blancs comme le lys ; neck = cou ; shoulders = épaules
+EN: who gave the explanation in a trembling voice:
+FR: qui donna l’explication d’une voix tremblante :
+G: gave = donna ; explanation = explication ; trembling voice = voix tremblante
+##
+EN: "It's the ghost!" And she locked the door.
+FR: « C’est le fantôme ! » Et elle ferma la porte à clé.
+G: ghost = fantôme ; locked = ferma la porte à clé ; door = porte
+##
+EN: Sorelli's dressing-room was fitted up with official, commonplace elegance.
+FR: La loge de la Sorelli était aménagée avec une élégance officielle et banale.
+G: was fitted up = était aménagée ; official = officielle ; commonplace = banale ; elegance = élégance
+EN: A pier-glass, a sofa, a dressing-table and a cupboard or two provided the necessary furniture.
+FR: Une psyché, un canapé, une coiffeuse et une ou deux armoires formaient le mobilier nécessaire.
+G: pier-glass = psyché ; sofa = canapé ; dressing-table = coiffeuse ; cupboard = armoires ; provided = formaient ; necessary = nécessaire ; furniture = mobilier
+EN: But the room seemed a palace to the brats of the corps de ballet, who were lodged in common dressing-rooms
+FR: Mais la pièce semblait un palais aux gamines du corps de ballet, qui étaient logées dans des loges communes
+G: room = pièce ; seemed = semblait ; palace = palais ; brats = gamines ; were lodged = étaient logées ; common = communes
+EN: where they spent their time singing, quarreling, smacking the dressers and hair-dressers
+FR: où elles passaient leur temps à chanter, à se disputer, à gifler les habilleuses et les coiffeuses
+G: spent their time = passaient leur temps ; singing = chanter ; quarreling = se disputer ; smacking = gifler ; dressers = habilleuses ; hair-dressers = coiffeuses
+EN: and buying one another glasses of cassis, beer, or even rhum, until the call-boy's bell rang.
+FR: et à s’offrir des verres de cassis, de bière ou même de rhum, jusqu’à ce que sonne la cloche de l’avertisseur.
+G: buying one another = s’offrir ; glasses = verres ; beer = bière ; even = même ; until = jusqu’à ce que ; call-boy = l’avertisseur ; bell = cloche ; rang = sonne
+##
+EN: Sorelli was very superstitious.
+FR: La Sorelli était très superstitieuse.
+G: superstitious = superstitieuse
+EN: She shuddered when she heard little Jammes speak of the ghost, called her a "silly little fool"
+FR: Elle frissonna en entendant la petite Jammes parler du fantôme, la traita de « petite sotte »
+G: shuddered = frissonna ; heard = en entendant ; speak of = parler du ; called her = la traita de ; silly little fool = petite sotte
+EN: and then, as she was the first to believe in ghosts in general, and the Opera ghost in particular, at once asked for details:
+FR: puis, comme elle était la première à croire aux fantômes en général, et au fantôme de l’Opéra en particulier, demanda aussitôt des détails :
+G: as = comme ; the first to believe = la première à croire ; in general = en général ; in particular = en particulier ; at once = aussitôt ; asked for = demanda ; details = détails
+##
+EN: "Have you seen him?"
+FR: « Vous l’avez vu ? »
+G: Have you seen him = Vous l’avez vu

@@ -1,0 +1,68 @@
+titre: White Fang
+auteur: Jack London (1906)
+jour: 10
+min: 14
+type: original
+niveau: B2
+intro: Le Grand Nord canadien, en plein hiver. Deux hommes et leurs chiens tirent un traîneau dans la forêt gelée… et quelque chose les suit. Vrai début du roman qui raconte la vie d’un chien-loup, Croc-Blanc.
+source: Texte original : Jack London, White Fang, chapitre 1 (domaine public, Project Gutenberg n° 910). Traduction et notes : Speak Up.
+---
+##
+EN: Dark spruce forest frowned on either side the frozen waterway.
+FR: De chaque côté du cours d’eau gelé, la sombre forêt d’épicéas prenait un air menaçant.
+G: Dark = sombre ; spruce = épicéas ; frowned = prenait un air menaçant ; on either side = De chaque côté ; frozen = gelé ; waterway = cours d’eau
+EN: The trees had been stripped by a recent wind of their white covering of frost,
+FR: Un vent récent avait arraché aux arbres leur manteau blanc de givre,
+G: trees = arbres ; had been stripped = avait arraché ; recent = récent ; covering = manteau ; frost = givre
+EN: and they seemed to lean towards each other, black and ominous, in the fading light.
+FR: et ils semblaient se pencher les uns vers les autres, noirs et menaçants, dans la lumière qui baissait.
+G: seemed = semblaient ; lean = se pencher ; towards each other = les uns vers les autres ; ominous = menaçants ; fading light = lumière qui baissait
+EN: A vast silence reigned over the land.
+FR: Un immense silence régnait sur le pays.
+G: vast = immense ; silence = silence ; reigned = régnait ; land = pays
+EN: The land itself was a desolation, lifeless, without movement, so lone and cold that the spirit of it was not even that of sadness.
+FR: Le pays lui-même était une désolation, sans vie, sans mouvement, si solitaire et si froid que son âme n’était même pas triste.
+G: itself = lui-même ; desolation = désolation ; lifeless = sans vie ; movement = mouvement ; lone = solitaire ; spirit = âme ; not even = n’était même pas ; sadness = triste
+EN: There was a hint in it of laughter, but of a laughter more terrible than any sadness--
+FR: Il y avait en lui comme un rire, mais un rire plus terrible que toute tristesse,
+G: hint = comme ; laughter = rire ; more terrible than = plus terrible que ; any sadness = toute tristesse
+EN: a laughter that was mirthless as the smile of the sphinx, a laughter cold as the frost and partaking of the grimness of infallibility.
+FR: un rire sans joie comme le sourire du sphinx, un rire froid comme le givre, qui avait la dureté de ce qui ne se trompe jamais.
+G: mirthless = sans joie ; smile = sourire ; cold as the frost = froid comme le givre ; partaking of = qui avait ; grimness = dureté ; infallibility = ce qui ne se trompe jamais
+EN: It was the masterful and incommunicable wisdom of eternity laughing at the futility of life and the effort of life.
+FR: C’était la sagesse souveraine et impossible à partager de l’éternité, qui riait de la vanité de la vie et des efforts de la vie.
+G: masterful = souveraine ; incommunicable = impossible à partager ; wisdom = sagesse ; eternity = éternité ; laughing at = riait de ; futility = vanité ; effort = efforts
+EN: It was the Wild, the savage, frozen-hearted Northland Wild.
+FR: C’était le Wild, la nature sauvage, le Grand Nord sauvage au cœur gelé.
+G: Wild = nature sauvage ; savage = sauvage ; frozen-hearted = au cœur gelé ; Northland = Grand Nord
+##
+EN: But there was life, abroad in the land and defiant.
+FR: Mais il y avait de la vie, qui parcourait le pays et le défiait.
+G: there was life = il y avait de la vie ; abroad in the land = qui parcourait le pays ; defiant = le défiait
+EN: Down the frozen waterway toiled a string of wolfish dogs.
+FR: Sur le cours d’eau gelé peinait une file de chiens à l’allure de loups.
+G: Down = Sur ; toiled = peinait ; string = file ; wolfish = à l’allure de loups ; dogs = chiens
+EN: Their bristly fur was rimed with frost.
+FR: Leur fourrure hérissée était couverte de givre.
+G: bristly = hérissée ; fur = fourrure ; rimed with frost = couverte de givre
+EN: Their breath froze in the air as it left their mouths, spouting forth in spumes of vapour that settled upon the hair of their bodies and formed into crystals of frost.
+FR: Leur souffle gelait dans l’air en sortant de leur gueule, jaillissant en jets de vapeur qui se déposaient sur leurs poils et se changeaient en cristaux de givre.
+G: breath = souffle ; froze = gelait ; left their mouths = en sortant de leur gueule ; spouting forth = jaillissant ; spumes of vapour = jets de vapeur ; settled upon = se déposaient sur ; hair = poils ; formed into = se changeaient en ; crystals = cristaux
+EN: Leather harness was on the dogs, and leather traces attached them to a sled which dragged along behind.
+FR: Les chiens portaient un harnais de cuir, et des traits de cuir les reliaient à un traîneau qui suivait, tiré derrière eux.
+G: Leather = cuir ; harness = harnais ; traces = traits ; attached them = les reliaient ; sled = traîneau ; dragged along behind = qui suivait, tiré derrière eux
+EN: The sled was without runners.
+FR: Le traîneau n’avait pas de patins.
+G: without runners = n’avait pas de patins
+EN: It was made of stout birch-bark, and its full surface rested on the snow.
+FR: Il était fait d’une solide écorce de bouleau, et toute sa surface reposait sur la neige.
+G: was made of = était fait d’ ; stout = solide ; birch-bark = écorce de bouleau ; full surface = toute sa surface ; rested on = reposait sur ; snow = neige
+EN: On the sled, securely lashed, was a long and narrow oblong box.
+FR: Sur le traîneau, solidement attachée, se trouvait une longue boîte étroite et rectangulaire.
+G: securely lashed = solidement attachée ; narrow = étroite ; oblong = rectangulaire ; box = boîte
+EN: There were other things on the sled--blankets, an axe, and a coffee-pot and frying-pan;
+FR: Il y avait d’autres choses sur le traîneau : des couvertures, une hache, une cafetière et une poêle ;
+G: blankets = couvertures ; axe = hache ; coffee-pot = cafetière ; frying-pan = poêle
+EN: but prominent, occupying most of the space, was the long and narrow oblong box.
+FR: mais ce qu’on voyait surtout, et qui occupait presque toute la place, c’était la longue boîte étroite et rectangulaire.
+G: prominent = ce qu’on voyait surtout ; occupying = occupait ; most of the space = presque toute la place

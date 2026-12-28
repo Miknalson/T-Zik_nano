@@ -1,0 +1,71 @@
+titre: The Secret of Chimneys
+auteur: Agatha Christie (1925)
+jour: 14
+min: 12
+type: resume
+niveau: A2-B1
+intro: Un aventurier anglais doit livrer un manuscrit à Londres. Il se retrouve mêlé à un meurtre dans un grand manoir, Chimneys, entre princes, espions et voleur de bijoux. Le roman est protégé en France : voici le début de l’histoire en anglais simple, sans dévoiler la fin.
+source: Histoire racontée en anglais simple pour Speak Up, d’après le roman d’Agatha Christie (texte original encore protégé en France).
+---
+##
+EN: Anthony Cade is an Englishman who lives in Africa.
+FR: Anthony Cade est un Anglais qui vit en Afrique.
+G: Englishman = Anglais ; lives = vit
+EN: He works as a guide for tourists, but he is bored. He wants adventure.
+FR: Il travaille comme guide pour touristes, mais il s’ennuie. Il veut de l’aventure.
+G: works as = travaille comme ; guide = guide ; tourists = touristes ; is bored = s’ennuie ; adventure = l’aventure
+EN: One day, he meets his old friend Jimmy McGrath, who asks him for a favour.
+FR: Un jour, il retrouve son vieil ami Jimmy McGrath, qui lui demande un service.
+G: One day = Un jour ; meets = retrouve ; old friend = vieil ami ; asks him for a favour = lui demande un service
+##
+EN: Jimmy has the memoirs of a famous politician from Herzoslovakia, a small kingdom in the Balkans.
+FR: Jimmy a les mémoires d’un célèbre homme politique de Herzoslovaquie, un petit royaume des Balkans.
+G: memoirs = mémoires ; famous = célèbre ; politician = homme politique ; kingdom = royaume
+EN: A publisher in London will pay a thousand pounds for them, but they must arrive before a certain date.
+FR: Un éditeur de Londres paiera mille livres pour les avoir, mais ils doivent arriver avant une certaine date.
+G: publisher = éditeur ; will pay = paiera ; a thousand pounds = mille livres ; must arrive = doivent arriver ; before = avant ; certain date = certaine date
+EN: Jimmy also has a packet of old letters. A man found them, and he wants to use them to blackmail an English lady.
+FR: Jimmy a aussi un paquet de vieilles lettres. Un homme les a trouvées, et il veut s’en servir pour faire chanter une dame anglaise.
+G: also = aussi ; packet = paquet ; letters = lettres ; found = a trouvées ; use them = s’en servir ; blackmail = faire chanter ; lady = dame
+EN: Jimmy wants to give the letters back to her.
+FR: Jimmy veut lui rendre ces lettres.
+G: give the letters back = lui rendre ces lettres
+##
+EN: Anthony agrees to take everything to England.
+FR: Anthony accepte de tout apporter en Angleterre.
+G: agrees = accepte ; take everything = tout apporter
+EN: But as soon as he arrives in London, strange things happen.
+FR: Mais dès qu’il arrive à Londres, des choses étranges se produisent.
+G: as soon as = dès qu’ ; strange things = des choses étranges ; happen = se produisent
+EN: Men follow him, someone searches his hotel room, and the letters disappear.
+FR: Des hommes le suivent, quelqu’un fouille sa chambre d’hôtel, et les lettres disparaissent.
+G: follow = suivent ; someone = quelqu’un ; searches = fouille ; hotel room = chambre d’hôtel ; disappear = disparaissent
+EN: Everybody seems to want the memoirs. Why are they so important?
+FR: Tout le monde semble vouloir les mémoires. Pourquoi sont-ils si importants ?
+G: Everybody = Tout le monde ; seems = semble ; so important = si importants
+##
+EN: The answer is in Herzoslovakia. The country has no king, and it has oil.
+FR: La réponse se trouve en Herzoslovaquie. Le pays n’a pas de roi, et il a du pétrole.
+G: answer = réponse ; country = pays ; no king = pas de roi ; oil = pétrole
+EN: Some powerful men want to put a new king on the throne: Prince Michael.
+FR: Des hommes puissants veulent mettre un nouveau roi sur le trône : le prince Michel.
+G: powerful = puissants ; put = mettre ; throne = trône
+EN: To make a secret deal, they invite the prince to Chimneys, a huge old house in the English countryside.
+FR: Pour conclure un accord secret, ils invitent le prince à Chimneys, une immense vieille demeure de la campagne anglaise.
+G: make a secret deal = conclure un accord secret ; invite = invitent ; huge = immense ; house = demeure ; countryside = campagne
+##
+EN: But on the first night, there is a shot in the dark.
+FR: Mais dès la première nuit, un coup de feu retentit dans le noir.
+G: first night = première nuit ; shot = coup de feu ; in the dark = dans le noir
+EN: In the morning, Prince Michael is found dead in the council chamber.
+FR: Le matin, on trouve le prince Michel mort dans la salle du conseil.
+G: is found dead = on trouve le prince Michel mort ; council chamber = salle du conseil
+EN: Superintendent Battle from Scotland Yard arrives to investigate.
+FR: Le commissaire Battle, de Scotland Yard, arrive pour enquêter.
+G: Superintendent = commissaire ; investigate = enquêter
+EN: Everybody in the house has a secret, and a famous jewel thief may be hiding among the guests.
+FR: Tout le monde dans la maison a un secret, et un célèbre voleur de bijoux se cache peut-être parmi les invités.
+G: jewel thief = voleur de bijoux ; may be hiding = se cache peut-être ; among = parmi ; guests = invités
+EN: Who is the killer? And who is Anthony Cade really? The answer will surprise you.
+FR: Qui est l’assassin ? Et qui est vraiment Anthony Cade ? La réponse va vous surprendre.
+G: killer = l’assassin ; really = vraiment ; will surprise you = va vous surprendre

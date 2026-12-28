@@ -1,0 +1,113 @@
+titre: The Adventures of Tom Sawyer
+auteur: Mark Twain (1876)
+jour: 8
+min: 12
+type: original
+niveau: B1-B2 (anglais familier du Missouri)
+intro: Tom, un garçon espiègle, vit chez sa tante Polly au bord du Mississippi. Elle le cherche partout… et il a encore fait une bêtise. Vrai début du roman. Les personnages parlent un anglais populaire (ain’t, I lay…) : les notes l’expliquent.
+source: Texte original : Mark Twain, The Adventures of Tom Sawyer, chapitre 1 (domaine public, Project Gutenberg n° 74). Traduction et notes : Speak Up.
+---
+##
+EN: "TOM!"
+FR: « TOM ! »
+EN: No answer.
+FR: Pas de réponse.
+G: No answer = Pas de réponse
+##
+EN: "TOM!"
+FR: « TOM ! »
+EN: No answer.
+FR: Pas de réponse.
+G: No answer = Pas de réponse
+##
+EN: "What's gone with that boy, I wonder? You TOM!"
+FR: « Où est-ce qu’il est passé, ce garçon, je me demande ? Toi, TOM ! »
+G: What's gone with = Où est-ce qu’il est passé ; I wonder = je me demande
+EN: No answer.
+FR: Pas de réponse.
+G: No answer = Pas de réponse
+##
+EN: The old lady pulled her spectacles down and looked over them about the room; then she put them up and looked out under them.
+FR: La vieille dame baissa ses lunettes et regarda par-dessus dans la pièce ; puis elle les remonta et regarda par-dessous.
+G: old lady = vieille dame ; pulled = baissa ; spectacles = lunettes ; looked over them = regarda par-dessus ; about the room = dans la pièce ; put them up = les remonta ; under them = par-dessous
+EN: She seldom or never looked THROUGH them for so small a thing as a boy;
+FR: Elle ne regardait presque jamais À TRAVERS elles pour une chose aussi petite qu’un garçon ;
+G: seldom or never = presque jamais ; THROUGH = À TRAVERS ; so small a thing as = une chose aussi petite qu’
+EN: they were her state pair, the pride of her heart, and were built for "style," not service--
+FR: c’était sa paire des grandes occasions, la fierté de son cœur, faite pour « faire chic », pas pour servir :
+G: state pair = paire des grandes occasions ; pride = fierté ; heart = cœur ; were built for = faite pour ; style = faire chic ; service = servir
+EN: she could have seen through a pair of stove-lids just as well.
+FR: elle aurait aussi bien vu à travers deux couvercles de poêle.
+G: could have seen = aurait aussi bien vu ; stove-lids = couvercles de poêle ; just as well = aussi bien
+EN: She looked perplexed for a moment, and then said, not fiercely, but still loud enough for the furniture to hear:
+FR: Elle eut l’air perplexe un instant, puis dit, sans colère, mais assez fort tout de même pour que les meubles l’entendent :
+G: looked perplexed = eut l’air perplexe ; for a moment = un instant ; fiercely = sans colère ; still = tout de même ; loud enough = assez fort ; furniture = meubles
+##
+EN: "Well, I lay if I get hold of you I'll--"
+FR: « Eh bien, je te garantis que si je t’attrape, je vais… »
+G: I lay = je te garantis ; get hold of you = je t’attrape
+##
+EN: She did not finish, for by this time she was bending down and punching under the bed with the broom,
+FR: Elle ne finit pas, car à ce moment-là elle se penchait et donnait des coups de balai sous le lit,
+G: finish = finit ; for = car ; by this time = à ce moment-là ; bending down = se penchait ; punching = donnait des coups ; broom = balai ; bed = lit
+EN: and so she needed breath to punctuate the punches with.
+FR: et il lui fallait donc du souffle pour accompagner chaque coup.
+G: needed = il lui fallait ; breath = souffle ; punctuate = accompagner ; punches = coup
+EN: She resurrected nothing but the cat.
+FR: Elle ne fit sortir que le chat.
+G: resurrected = fit sortir ; nothing but = que ; cat = chat
+##
+EN: "I never did see the beat of that boy!"
+FR: « J’ai jamais vu un garçon pareil ! »
+G: the beat of = un garçon pareil
+##
+EN: She went to the open door and stood in it and looked out among the tomato vines and "jimpson" weeds that constituted the garden.
+FR: Elle alla à la porte ouverte, s’arrêta sur le seuil et regarda parmi les plants de tomates et les mauvaises herbes qui formaient le jardin.
+G: open door = porte ouverte ; stood in it = s’arrêta sur le seuil ; looked out = regarda ; among = parmi ; tomato vines = plants de tomates ; weeds = mauvaises herbes ; constituted = formaient ; garden = jardin
+EN: No Tom.
+FR: Pas de Tom.
+EN: So she lifted up her voice at an angle calculated for distance and shouted:
+FR: Alors elle éleva la voix dans la bonne direction pour porter loin et cria :
+G: lifted up her voice = éleva la voix ; at an angle calculated for distance = dans la bonne direction pour porter loin ; shouted = cria
+##
+EN: "Y-o-u-u TOM!"
+FR: « T-o-o-oi, TOM ! »
+##
+EN: There was a slight noise behind her and she turned just in time to seize a small boy by the slack of his roundabout and arrest his flight.
+FR: Il y eut un léger bruit derrière elle, et elle se retourna juste à temps pour attraper un petit garçon par le bas de sa veste et l’empêcher de s’enfuir.
+G: slight = léger ; noise = bruit ; behind = derrière ; turned = se retourna ; just in time = juste à temps ; seize = attraper ; slack = le bas ; roundabout = veste ; arrest his flight = l’empêcher de s’enfuir
+##
+EN: "There! I might 'a' thought of that closet. What you been doing in there?"
+FR: « Voilà ! J’aurais dû penser à ce placard. Qu’est-ce que tu fabriquais là-dedans ? »
+G: There = Voilà ; might 'a' thought of = J’aurais dû penser à ; closet = placard ; What you been doing = Qu’est-ce que tu fabriquais ; in there = là-dedans
+##
+EN: "Nothing."
+FR: « Rien. »
+G: Nothing = Rien
+##
+EN: "Nothing! Look at your hands. And look at your mouth. What IS that truck?"
+FR: « Rien ! Regarde tes mains. Et regarde ta bouche. Qu’est-ce que c’est que CE truc ? »
+G: Look at = Regarde ; hands = mains ; mouth = bouche ; truck = truc
+##
+EN: "I don't know, aunt."
+FR: « Je sais pas, ma tante. »
+G: aunt = ma tante
+##
+EN: "Well, I know. It's jam--that's what it is. Forty times I've said if you didn't let that jam alone I'd skin you. Hand me that switch."
+FR: « Eh bien, moi je sais. C’est de la confiture, voilà ce que c’est. Je t’ai dit quarante fois que si tu ne laissais pas cette confiture tranquille, je t’écorcherais. Passe-moi cette badine. »
+G: jam = confiture ; Forty times = quarante fois ; let that jam alone = laissais pas cette confiture tranquille ; I'd skin you = je t’écorcherais ; Hand me = Passe-moi ; switch = badine
+##
+EN: The switch hovered in the air--the peril was desperate--
+FR: La badine resta suspendue en l’air ; le danger était extrême…
+G: hovered = resta suspendue ; peril = danger ; desperate = extrême
+##
+EN: "My! Look behind you, aunt!"
+FR: « Oh là ! Regarde derrière toi, ma tante ! »
+G: My = Oh là ; Look behind you = Regarde derrière toi
+##
+EN: The old lady whirled round, and snatched her skirts out of danger.
+FR: La vieille dame fit volte-face et releva vivement ses jupes pour les mettre à l’abri.
+G: whirled round = fit volte-face ; snatched = releva vivement ; skirts = jupes ; out of danger = à l’abri
+EN: The lad fled on the instant, scrambled up the high board-fence, and disappeared over it.
+FR: Le gamin s’enfuit à l’instant même, escalada la haute palissade et disparut de l’autre côté.
+G: lad = gamin ; fled = s’enfuit ; on the instant = à l’instant même ; scrambled up = escalada ; board-fence = palissade ; disappeared over it = disparut de l’autre côté

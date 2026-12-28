@@ -1,0 +1,75 @@
+titre: The Little Prince
+auteur: Antoine de Saint-Exupéry (1943)
+jour: 12
+min: 12
+type: resume
+niveau: A2
+intro: Un aviateur tombé en panne dans le désert rencontre un petit garçon venu d’une autre planète. L’œuvre et sa traduction anglaise sont encore protégées : voici l’histoire racontée en anglais simple.
+source: Histoire racontée en anglais simple pour Speak Up, d’après Le Petit Prince d’Antoine de Saint-Exupéry (texte et traduction anglaise encore protégés).
+---
+##
+EN: A pilot's plane breaks down in the Sahara desert, a thousand miles from any town.
+FR: L’avion d’un pilote tombe en panne dans le désert du Sahara, à mille milles de toute ville.
+G: pilot's plane = L’avion d’un pilote ; breaks down = tombe en panne ; desert = désert ; a thousand miles from = à mille milles de ; any town = toute ville
+EN: He is alone, and he has only enough water for eight days.
+FR: Il est seul, et il n’a de l’eau que pour huit jours.
+G: alone = seul ; only enough water for eight days = n’a de l’eau que pour huit jours
+EN: The next morning, a strange little voice wakes him up: "Please, draw me a sheep!"
+FR: Le lendemain matin, une drôle de petite voix le réveille : « S’il te plaît, dessine-moi un mouton ! »
+G: The next morning = Le lendemain matin ; strange = drôle de ; voice = voix ; wakes him up = le réveille ; draw = dessine-moi ; sheep = mouton
+EN: In front of him stands a little boy with golden hair.
+FR: Devant lui se tient un petit garçon aux cheveux dorés.
+G: In front of = Devant ; stands = se tient ; golden hair = cheveux dorés
+##
+EN: The pilot draws a sheep, but the boy is not happy: "This one is sick. This one is too old."
+FR: Le pilote dessine un mouton, mais le garçon n’est pas content : « Celui-là est malade. Celui-là est trop vieux. »
+G: draws = dessine ; is not happy = n’est pas content ; This one = Celui-là ; sick = malade ; too old = trop vieux
+EN: So the pilot draws a box and says: "The sheep you want is inside."
+FR: Alors le pilote dessine une caisse et dit : « Le mouton que tu veux est dedans. »
+G: So = Alors ; box = caisse ; inside = dedans
+EN: The boy smiles. "That's exactly what I wanted!"
+FR: Le garçon sourit. « C’est exactement ce que je voulais ! »
+G: smiles = sourit ; exactly = exactement ; what I wanted = ce que je voulais
+##
+EN: Day after day, the pilot learns the little prince's story.
+FR: Jour après jour, le pilote découvre l’histoire du petit prince.
+G: Day after day = Jour après jour ; learns = découvre ; story = l’histoire
+EN: The boy comes from a tiny planet, not much bigger than a house.
+FR: Le garçon vient d’une toute petite planète, à peine plus grande qu’une maison.
+G: comes from = vient d’ ; tiny = toute petite ; not much bigger than = à peine plus grande qu’
+EN: On his planet there are three small volcanoes and one beautiful flower: a rose.
+FR: Sur sa planète, il y a trois petits volcans et une belle fleur : une rose.
+G: volcanoes = volcans ; beautiful = belle ; flower = fleur
+EN: He loved the rose, but she was proud and difficult, and he did not understand her.
+FR: Il aimait la rose, mais elle était fière et difficile, et il ne la comprenait pas.
+G: loved = aimait ; proud = fière ; difficult = difficile ; did not understand = ne la comprenait pas
+EN: So he left to travel among the stars.
+FR: Alors il est parti voyager parmi les étoiles.
+G: left = est parti ; travel = voyager ; among = parmi ; stars = étoiles
+##
+EN: On other planets he met strange adults: a king with nobody to rule, a vain man, a businessman who counts the stars all day.
+FR: Sur d’autres planètes, il a rencontré de drôles de grandes personnes : un roi qui n’a personne à gouverner, un vaniteux, un homme d’affaires qui compte les étoiles toute la journée.
+G: met = a rencontré ; adults = grandes personnes ; king = roi ; nobody to rule = n’a personne à gouverner ; vain man = vaniteux ; businessman = homme d’affaires ; counts = compte ; all day = toute la journée
+EN: "Grown-ups are very strange," he thinks.
+FR: « Les grandes personnes sont bien bizarres », pense-t-il.
+G: Grown-ups = Les grandes personnes ; very strange = bien bizarres ; thinks = pense-t-il
+##
+EN: On Earth, he meets a fox. The fox asks him to tame him, to make him his friend.
+FR: Sur la Terre, il rencontre un renard. Le renard lui demande de l’apprivoiser, d’en faire son ami.
+G: Earth = Terre ; fox = renard ; asks him = lui demande ; tame = l’apprivoiser ; make him his friend = d’en faire son ami
+EN: When they say goodbye, the fox gives him a secret: you can only see well with your heart, because the most important things are invisible to the eyes.
+FR: Quand ils se disent au revoir, le renard lui confie un secret : on ne voit bien qu’avec le cœur, parce que les choses les plus importantes sont invisibles pour les yeux.
+G: say goodbye = se disent au revoir ; gives him a secret = lui confie un secret ; you can only see well = on ne voit bien ; heart = cœur ; the most important things = les choses les plus importantes ; invisible = invisibles ; eyes = yeux
+EN: Now the little prince understands: his rose is special because he gave her his time and his love.
+FR: Maintenant, le petit prince comprend : sa rose est unique parce qu’il lui a donné son temps et son amour.
+G: understands = comprend ; special = unique ; gave her = lui a donné ; time = temps ; love = amour
+##
+EN: After a year on Earth, he wants to go home to his flower.
+FR: Après un an sur la Terre, il veut rentrer chez lui, auprès de sa fleur.
+G: After a year = Après un an ; go home = rentrer chez lui ; to his flower = auprès de sa fleur
+EN: One evening, he leaves, and the pilot never sees him again.
+FR: Un soir, il s’en va, et le pilote ne le revoit jamais.
+G: One evening = Un soir ; leaves = s’en va ; never sees him again = ne le revoit jamais
+EN: But now, when the pilot looks at the night sky, he listens to the stars, and they all seem to laugh.
+FR: Mais maintenant, quand le pilote regarde le ciel la nuit, il écoute les étoiles, et elles semblent toutes rire.
+G: night sky = ciel la nuit ; listens to = écoute ; seem to laugh = semblent toutes rire
