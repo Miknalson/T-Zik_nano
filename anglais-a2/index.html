@@ -651,7 +651,7 @@ const TIPS=['Parlez à voix haute, même seul : votre bouche doit s’habituer a
 /* ============================ ÉTAT ============================ */
 const KEY='speakup-a2-v1';
 let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
-S=Object.assign({xp:0,streak:0,last:'',done:{},cards:{},lvl:20,placed:false,tested:false,key:'',model:'claude-haiku-5-5',errs:{},extra:{},words:[],verbs:{},plSave:null,voiceMode:null,sttKey:'',sttModel:'whisper-1',tutorLvl:15,basics:{},basicsDone:{},blur:false,job:'contrôleur de gestion',speed:'auto',fr:true,hist:{},day:{},ex:{ok:0,n:0},convos:0},S||{});
+S=Object.assign({xp:0,streak:0,last:'',done:{},cards:{},lvl:20,placed:false,tested:false,key:'',model:'claude-haiku-5-5',aiModel:'gpt-5.4-mini',errs:{},extra:{},words:[],verbs:{},plSave:null,voiceMode:null,sttKey:'',sttModel:'whisper-1',tutorLvl:15,basics:{},basicsDone:{},blur:false,job:'contrôleur de gestion',speed:'auto',fr:true,hist:{},day:{},ex:{ok:0,n:0},convos:0},S||{});
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 function dayRec(){if(S.day.d!==today())S.day={d:today(),rev:false,learn:false,turns:0};return S.day}
 const LV=[[18,'A1 – débutant'],[30,'A2 – début'],[50,'A2 solide'],[68,'A2+ (vers B1)'],[101,'B1']];
@@ -1200,28 +1200,29 @@ function vProg(){
   <div class="card"><h3>Cette semaine (points)</h3><div class="bars">${days.map(d=>`<div><i style="height:${Math.max(4,(S.hist[d[0]]||0)/mx*70)}px"></i>${d[1]}</div>`).join('')}</div></div>
   <div class="card"><h3>À travailler</h3>${errs.length?'<ul style="margin:8px 0 0;padding-left:20px">'+errs.map(e=>`<li>${esc(e[0])} <span class="mute">(×${e[1]})</span></li>`).join('')+'</ul>':'<p class="mute" style="margin:6px 0 0">Vos erreurs fréquentes, relevées par le tuteur, apparaîtront ici.</p>'}</div>
   <div class="card"><h3>Réglages</h3>
-   <div style="font-weight:800;margin-bottom:6px">🎙️ Reconnaissance vocale en ligne (OpenAI)</div>
-   <p class="mute" style="margin:0 0 8px">Enregistre votre voix et la fait transcrire par OpenAI : bien plus fiable que Safari, avec un vrai score de prononciation. Coût indicatif : environ 0,006 $ par minute d’audio, soit quelques centimes par mois (à vérifier sur la page tarifs d’OpenAI).</p>
-   ${S.sttKey?`<div class="tip" style="margin:0 0 8px">✅ Clé enregistrée (••••${esc(S.sttKey.slice(-4))}) · transcription en ligne <b>active</b>.</div><div class="row" style="margin:0 0 8px"><button class="btn" onclick="vMicTest()">🎙️ Tester ma voix</button><button class="btn ghost" onclick="S.sttKey='';save();vProg()">Supprimer la clé</button></div>`
+   <div style="font-weight:800;margin-bottom:6px">🔑 Clé OpenAI : Emma + reconnaissance vocale</div>
+   <p class="mute" style="margin:0 0 8px">Une seule clé sert à la conversation avec Emma et à la transcription de votre voix. Transcription : bien plus fiable que Safari, avec un vrai score de prononciation. Coût indicatif : environ 0,006 $ par minute d’audio, soit quelques centimes par mois (à vérifier sur la page tarifs d’OpenAI).</p>
+   ${S.sttKey?`<div class="tip" style="margin:0 0 8px">✅ Clé enregistrée (••••${esc(S.sttKey.slice(-4))}) · Emma et la transcription en ligne <b>actives</b>.</div><div class="row" style="margin:0 0 8px"><button class="btn" onclick="vMicTest()">🎙️ Tester ma voix</button><button class="btn ghost" onclick="S.sttKey='';save();vProg()">Supprimer la clé</button></div>`
    :`<div class="row" style="margin:0 0 8px"><input type="password" id="sttk" placeholder="sk-…" style="flex:1;min-width:0" autocapitalize="off" autocorrect="off" spellcheck="false"><button class="btn primary" onclick="saveStt()">Enregistrer</button></div>`}
    <details style="margin:0 0 12px"><summary style="cursor:pointer;font-weight:800;color:var(--brand)">Comment obtenir la clé (5 minutes)</summary>
     <ol style="margin:8px 0 0;padding-left:20px;font-size:14px">
      <li>Créez un compte sur <b>platform.openai.com</b>.</li>
      <li><b>Billing</b> : ajoutez un petit crédit (5 $) et <b>désactivez la recharge automatique</b>.</li>
      <li><b>Limits</b> : fixez un budget mensuel d’environ 5 $.</li>
-     <li><b>API keys</b> : créez une clé <b>restreinte</b> avec uniquement le droit <b>Audio / Transcription</b>. Copiez-la tout de suite (affichée une seule fois).</li>
+     <li><b>API keys</b> : créez une clé <b>restreinte</b> avec le droit <b>Model capabilities</b> (écriture), qui couvre Emma et la transcription. Copiez-la tout de suite (affichée une seule fois).</li>
      <li>Collez-la ci-dessus. Elle reste sur votre iPhone, envoyée uniquement à OpenAI.</li></ol></details>
    <div style="font-weight:800;margin-bottom:6px">Saisie vocale</div><select id="vm" style="width:100%;margin-bottom:12px" onchange="S.voiceMode=this.value||null;save();toast('Enregistré ✅',1800)"><option value="" ${!S.voiceMode?'selected':''}>Automatique (conseillé)</option><option value="cloud" ${S.voiceMode==='cloud'?'selected':''}>Transcription en ligne (OpenAI)</option><option value="keyboard" ${S.voiceMode==='keyboard'?'selected':''}>Dictée du clavier iPhone (le plus fiable)</option><option value="mic" ${S.voiceMode==='mic'?'selected':''}>Micro intégré uniquement</option></select>
    <div style="font-weight:800;margin-bottom:6px">Votre métier</div><div class="row" style="margin:0 0 12px"><input type="text" id="jobin" value="${esc(S.job||'')}" placeholder="ex. contrôleur de gestion" style="flex:1"><button class="btn primary" onclick="S.job=$('jobin').value.trim();save();toast('Métier enregistré ✅',2000)">OK</button></div>
+   <div style="font-weight:800;margin-bottom:6px">Modèle d’Emma (OpenAI)</div><div class="row" style="margin:0 0 12px"><input type="text" id="aimod" value="${esc(S.aiModel||'')}" placeholder="gpt-5.4-mini" style="flex:1" autocapitalize="off" autocorrect="off" spellcheck="false"><button class="btn primary" onclick="S.aiModel=$('aimod').value.trim()||'gpt-5.4-mini';save();toast('Modèle enregistré ✅',2000)">OK</button></div>
    <div class="row" style="margin:0 0 12px"><button class="btn primary" onclick="vMicTest()">🎙️ Tester mon micro</button></div>
-   <div class="row"><button class="btn" onclick="startPlacement()">Refaire le test de niveau</button><button class="btn" onclick="S.key='';save();go('chat')">🔑 Clé du tuteur IA</button></div>
+   <div class="row"><button class="btn" onclick="startPlacement()">Refaire le test de niveau</button><button class="btn" onclick="S.sttKey='';save();go('chat')">🔑 Changer la clé OpenAI</button></div>
    <div class="row"><button class="btn bad" id="rst" onclick="rstGo()">Réinitialiser</button></div>
    <div style="font-weight:800;margin:14px 0 6px">Sauvegarde de ma progression</div><p class="mute" style="margin:0 0 8px">Utile pour passer de Safari à l’application de l’écran d’accueil, ou après une réinstallation (la clé du tuteur n’est pas incluse).</p>
    <textarea id="bk" style="width:100%;min-height:70px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;padding:8px" placeholder="Collez ici une sauvegarde pour la restaurer"></textarea>
    <div class="row"><button class="btn" onclick="exportSave()">📋 Copier ma sauvegarde</button><button class="btn" onclick="importSave()">📥 Restaurer</button><button class="btn" onclick="forceUpdate()">🔄 Actualiser</button></div>
    <p class="mute" style="margin:10px 0 0">Version : ${BUILD===UNSTAMPED?'locale':BUILD}</p></div>`;
 }
-function saveStt(){const k=($('sttk').value||'').trim();if(!/^sk-/.test(k)){toast('Une clé OpenAI commence par « sk- ».',3500);return}S.sttKey=k;S.voiceMode=null;save();toast('Clé enregistrée ✅ Essayez « Tester ma voix ».',3500);vProg()}
+function saveStt(){const k=($('sttk').value||'').trim();if(!/^sk-/.test(k)||/^sk-ant-/.test(k)){toast('Une clé OpenAI commence par « sk- ».',3500);return}S.sttKey=k;S.voiceMode=null;save();toast('Clé enregistrée ✅ Essayez « Tester ma voix ».',3500);vProg()}
 function rstGo(){const b=$('rst');if(b.dataset.ok){try{localStorage.removeItem(KEY)}catch(e){}location.reload()}else{b.dataset.ok=1;b.textContent='Confirmer : tout effacer'}}
 
 /* ============================ TUTEUR IA ============================ */
@@ -1230,18 +1231,27 @@ let chatOpen=false,chatListening=false,chatSession=0;
 function openEmma(){chatOpen=true;vChat();if(!chat.length)send('[start]',null,true)}
 function closeEmma(){chatSession++;chatOpen=false;chatListening=false;hands=false;cancelMic();spk++;try{speechSynthesis.cancel()}catch(e){}emmaTalk(false);busy=false;vChat()}
 function resetEmma(){if(busy||chatListening)return;chatSession++;chat=[];logHTML='';fb=[];chatOpen=false;vChat()}
-async function api(system,messages,max=900){
-  const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',
-    headers:{'content-type':'application/json','x-api-key':S.key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
-    body:JSON.stringify({model:S.model,max_tokens:max,system,messages})});
-  const j=await r.json();
+async function api(system,messages,max=900){   // tuteur Emma : API OpenAI (Chat Completions), même clé que la transcription
+  const body={model:S.aiModel||'gpt-5.4-mini',messages:[{role:'system',content:system}].concat(messages),
+    max_completion_tokens:max+1500,reasoning_effort:'low',response_format:{type:'json_object'}};
+  let r,j;
+  for(let t=0;t<3;t++){
+    r=await fetch('https://api.openai.com/v1/chat/completions',{method:'POST',
+      headers:{'content-type':'application/json',Authorization:'Bearer '+S.sttKey},body:JSON.stringify(body)});
+    j=await r.json().catch(()=>({}));
+    const p=r.status===400&&j.error&&j.error.param;   // modèle qui refuse un réglage : on le retire et on réessaie
+    if(p&&p in body&&p!=='model'&&p!=='messages'){delete body[p];continue}
+    break;
+  }
   if(!r.ok){
-    const m=(j.error&&j.error.message)||('Erreur '+r.status);
-    if(/credit balance|too low|billing|purchase credits/i.test(m))throw new Error('Votre crédit Anthropic est épuisé : le tuteur s’arrête, c’est voulu (aucun dépassement). Ajoutez des fonds dans la console, rubrique Facturation, puis réessayez.');
+    const m=(j.error&&j.error.message)||('Erreur '+r.status),c=j.error&&j.error.code;
+    if(c==='insufficient_quota'||/quota|billing/i.test(m))throw new Error('Votre crédit OpenAI est épuisé (ou la limite de budget est atteinte) : Emma s’arrête, c’est voulu (aucun dépassement). Ajoutez des fonds sur platform.openai.com, rubrique Billing, puis réessayez.');
+    if(r.status===401||r.status===403)throw new Error('Clé OpenAI refusée (401/403). Vérifiez qu’elle a le droit « Model capabilities » (Progrès → Réglages).');
+    if(c==='model_not_found'||r.status===404)throw new Error(`Le modèle « ${S.aiModel} » n’est pas disponible sur votre compte OpenAI. Changez-le dans Progrès → Réglages.`);
     if(r.status===429)throw new Error('Trop de demandes en peu de temps : attendez quelques secondes puis réessayez.');
     throw new Error(m);
   }
-  return j.content.map(c=>c.text||'').join('');
+  return ((j.choices&&j.choices[0]&&j.choices[0].message&&j.choices[0].message.content)||'');
 }
 function style(){const l=tutLvl();
   if(scen==='basics'||l<12)return 'ABSOLUTE BEGINNER. At most 2 very short segments of max 5 words each, one idea only, present simple, only the most basic words, no contractions, no idioms. Speak as to a child: slow, simple, repeat the key word.';
@@ -1280,11 +1290,11 @@ function salvageAI(raw){   // réponse JSON coupée ou abîmée : on récupère 
 function parseAI(raw){const d=jsonOf(raw);return d&&typeof d.reply==='string'?d:salvageAI(raw)}
 function vChat(){
   document.body.classList.remove('emma-conversation-open');
-  if(!S.key){
-    $('view').innerHTML=`<h2>🤖 Votre tuteur</h2><div class="card"><p>Le tuteur discute avec vous à la voix, vous corrige comme un professeur, travaille votre prononciation et fait évoluer votre niveau. Il utilise l’IA <b>Claude</b> et demande une <b>clé API</b> :</p>
-    <ol><li>Créez un compte sur <b>console.anthropic.com</b></li><li>Ajoutez un petit crédit (Billing)</li><li>Menu <b>API Keys</b> → créez une clé et collez-la ci-dessous</li></ol>
-    <input type="password" id="key" placeholder="sk-ant-…" style="width:100%"><button class="btn primary big" style="margin-top:10px" onclick="saveKey()">Enregistrer</button>
-    <p class="mute">La clé reste dans votre navigateur et n’est envoyée qu’à Anthropic. Sans clé, le reste du cours fonctionne normalement.</p></div>
+  if(!S.sttKey){
+    $('view').innerHTML=`<h2>🤖 Votre tutrice Emma</h2><div class="card"><p>Emma discute avec vous à la voix, vous corrige comme un professeur, travaille votre prononciation et fait évoluer votre niveau. Elle utilise l’IA d’<b>OpenAI</b> et demande une <b>clé API</b> (la même que pour la reconnaissance vocale) :</p>
+    <ol><li>Créez un compte sur <b>platform.openai.com</b></li><li><b>Billing</b> : ajoutez un petit crédit (5 $) et désactivez la recharge automatique</li><li><b>Limits</b> : fixez un budget mensuel d’environ 5 $</li><li><b>API keys</b> : créez une clé restreinte avec le droit <b>Model capabilities</b> (écriture), puis collez-la ci-dessous</li></ol>
+    <input type="password" id="key" placeholder="sk-…" style="width:100%" autocapitalize="off" autocorrect="off" spellcheck="false"><button class="btn primary big" style="margin-top:10px" onclick="saveKey()">Enregistrer</button>
+    <p class="mute">La clé reste dans votre navigateur et n’est envoyée qu’à OpenAI. Sans clé, le reste du cours fonctionne normalement.</p></div>
     <div class="card"><h3>💬 Gratuit avec votre abonnement Claude</h3><p>Votre abonnement à l’application Claude ne peut pas alimenter ce tuteur (l’API est facturée à part). Mais vous pouvez parler à Claude directement dans son application, <b>en mode vocal</b>, avec un professeur réglé sur votre niveau :</p>
     <ol><li>Copiez le texte ci-dessous.</li><li>Dans l’application Claude : <b>Projets → Nouveau projet</b> → collez-le dans les <b>instructions</b>.</li><li>Ouvrez une conversation dans ce projet et activez le micro 🎙️ (mode vocal).</li></ol>
     <textarea id="pp" readonly style="width:100%;min-height:120px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:13px;padding:10px">${esc(profPrompt())}</textarea>
@@ -1316,7 +1326,7 @@ function vEmmaConversation(){
   const l=$('log');l.scrollTop=l.scrollHeight;emmaMount($('stage'));
 }
 
-function saveKey(){const k=$('key').value.trim();if(!k)return;S.key=k;save();vChat()}
+function saveKey(){const k=$('key').value.trim();if(!k)return;if(!/^sk-/.test(k)||/^sk-ant-/.test(k)){toast('Une clé OpenAI commence par « sk- » (pas « sk-ant- », qui est une clé Anthropic).',4000);return}S.sttKey=k;S.voiceMode=null;save();vChat()}
 function sendTxt(){if(busy||chatListening)return;const t=$('txt'),v=t.value.trim();if(v){t.value='';send(v,null)}}
 const setStatus=h=>{const e=$('status');if(e)e.innerHTML=h};
 function addLog(h){const l=$('log'),count=l&&logHTML?l.children.length:0;logHTML+=h;if(l){l.innerHTML=logHTML;const first=l.children[count];l.scrollTop=h.includes('bubble bot')&&first?Math.max(0,first.getBoundingClientRect().top-l.getBoundingClientRect().top+l.scrollTop-20):l.scrollHeight}}
@@ -1337,7 +1347,7 @@ async function send(text,conf,hidden){
   setStatus('🤔 Le tuteur réfléchit…');
   let d,raw;
   try{const n=chat.length;raw=await api(sysPrompt(),chat.slice(n>15?n-15:0),2000);d=parseAI(raw)}
-  catch(e){if(session!==chatSession)return;chat.pop();if(!hidden)dayRec().turns--;busy=false;setStatus(`⚠️ ${esc(e.message)}${/auth|key|401|x-api-key/i.test(e.message)?' — vérifiez votre clé (Progrès → 🔑).':''}${hidden?' <button class="btn" onclick="send(\'[start]\',null,true)">Réessayer</button>':''}`);return}
+  catch(e){if(session!==chatSession)return;chat.pop();if(!hidden)dayRec().turns--;busy=false;setStatus(`⚠️ ${esc(e.message)}${/auth|clé|key|401|403/i.test(e.message)?' — vérifiez votre clé (Progrès → 🔑).':''}${hidden?' <button class="btn" onclick="send(\'[start]\',null,true)">Réessayer</button>':''}`);return}
   if(session!==chatSession)return;
   chat.push({role:'assistant',content:raw});setStatus('');
   const ri=T(d.reply);
